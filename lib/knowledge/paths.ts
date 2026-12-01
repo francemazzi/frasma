@@ -166,6 +166,7 @@ export const EXTRA_SITEMAP_PATHS = [
   "/llms.txt",
   "/llms-it.txt",
   "/studio",
+  "/progetti",
   "/programmatore-freelance",
   "/blog",
   "/privacy",

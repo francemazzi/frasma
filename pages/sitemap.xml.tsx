@@ -1,5 +1,5 @@
 import type { GetServerSideProps } from "next";
-import { SITE_URL } from "../lib/seo";
+import { absoluteUrl } from "../lib/seo";
 import {
   buildSitemapXml,
   catalogSitemapEntries,
@@ -19,20 +19,20 @@ export const getServerSideProps: GetServerSideProps = async ({ res }) => {
     posts[0]?.updatedAt ?? posts[0]?.publishedAt ?? today;
 
   const catalogEntries = catalogSitemapEntries(today).map((entry) =>
-    entry.loc === `${SITE_URL}/blog`
+    entry.loc === absoluteUrl("/blog")
       ? { ...entry, lastmod: latestPostDate }
       : entry,
   );
 
   const blogEntries: SitemapEntry[] = posts.map((post) => ({
-    loc: `${SITE_URL}/blog/${post.slug}`,
+    loc: absoluteUrl(`/blog/${post.slug}`),
     lastmod: post.updatedAt ?? post.publishedAt,
     changefreq: "monthly",
     priority: "0.6",
   }));
 
   const tagEntries: SitemapEntry[] = tags.map((tag) => ({
-    loc: `${SITE_URL}/blog/tag/${tag}`,
+    loc: absoluteUrl(`/blog/tag/${tag}`),
     lastmod: latestPostDate,
     changefreq: "weekly",
     priority: "0.5",
