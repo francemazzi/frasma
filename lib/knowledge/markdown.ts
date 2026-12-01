@@ -1,5 +1,5 @@
 import { CONTACT, whatsappHref } from "../contact";
-import { SITE_URL, SMITHERY_SERVER_URL } from "../seo";
+import { absoluteUrl, SMITHERY_SERVER_URL } from "../seo";
 import { getFrasmaProfile, knowledgeCatalog } from "./catalog";
 import { campaignLandingFor } from "../campaign";
 import { faqsForEntry } from "./faqs";
@@ -31,7 +31,7 @@ function hubCopy(locale: Locale, key: string): string {
 }
 
 function absolute(path: string): string {
-  return path === "/" ? SITE_URL : `${SITE_URL}${path}`;
+  return absoluteUrl(path);
 }
 
 function normalizePath(pathname: string): string {

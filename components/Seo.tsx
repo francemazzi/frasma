@@ -5,7 +5,6 @@ import {
   SHARE_IMAGE_HEIGHT,
   SHARE_IMAGE_WIDTH,
   SITE_NAME,
-  SITE_URL,
 } from "../lib/seo";
 
 type SeoProps = {
@@ -135,7 +134,7 @@ export default function Seo({
           }}
         />
       )}
-      <link rel="home" href={SITE_URL} />
+      <link rel="home" href={absoluteUrl("/")} />
     </Head>
   );
 }

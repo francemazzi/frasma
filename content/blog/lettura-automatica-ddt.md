@@ -6,7 +6,7 @@ seoDescription: "Come funziona la lettura automatica dei DDT: campi da estrarre,
 excerpt: "La lettura automatica dei DDT non è un OCR magico: estrae i campi, segnala i dubbi e chiede a una persona di confermare prima dell'import."
 coverImage: /images/blog/cover-lettura-automatica-ddt.png
 publishedAt: "2026-10-22"
-updatedAt: "2026-10-22"
+updatedAt: "2026-12-01"
 tags:
   - intelligenza-artificiale
   - automazione-documentale
@@ -91,7 +91,7 @@ I documenti puliti arrivano già strutturati. Quelli dubbi restano in coda, con 
 
 ### L'import è un passo successivo
 
-Excel può essere il primo registro, come nel tutorial. Non è l'arrivo. L'arrivo è il tracciato verso Mago, TeamSystem o l'ERP già in uso, dopo la conferma. La [pagina sul flusso ordini e DDT](/lp/ordini-ddt) descrive lo stesso percorso: da email e PDF a dati verificabili, poi trasferimento nel formato concordato.
+Excel può essere il primo registro, come nel tutorial. Non è l'arrivo. L'arrivo è il tracciato verso Mago, TeamSystem o l'ERP già in uso, dopo la conferma. La [pagina sul flusso DDT verso ERP](/servizi/ddt-erp) descrive lo stesso percorso: da email e PDF a dati verificabili, poi trasferimento nel formato concordato.
 
 ## Il controllo umano prima dell'import
 
@@ -136,7 +136,7 @@ Non si sceglie «un software di lettura DDT» in astratto. Si sceglie un perimet
 4. **Provate la lettura su quel campione.** Confrontate campo per campo. Contate le eccezioni. Non chiedete «quanto risparmiamo»: chiedete quali campi tornano e quali no.
 5. **Decidete l'arrivo.** Registro di controllo, poi import in Mago o TeamSystem. Non un agente con permesso di scrittura.
 
-Per un prototipo già spiegato, partite dal [tutorial sui DDT da email](/blog/automatizzare-ddt-email-intelligenza-artificiale): whitelist, estrazione, Excel, eccezioni. Se il problema è più largo — DDT, fatture, schede, preventivo — il racconto è il caso [Documenti ERP e preventivi manifatturieri](/casi/documenti-erp-manifattura). Se state valutando il flusso da ordini e bolle verso il gestionale, c'è la [pagina ordini e DDT](/lp/ordini-ddt).
+Per un prototipo già spiegato, partite dal [tutorial sui DDT da email](/blog/automatizzare-ddt-email-intelligenza-artificiale): whitelist, estrazione, Excel, eccezioni. Se il problema è più largo — DDT, fatture, schede, preventivo — il racconto è il caso [Documenti ERP e preventivi manifatturieri](/casi/documenti-erp-manifattura). Se state valutando il flusso da ordini e bolle verso il gestionale, c'è la [pagina DDT verso ERP](/servizi/ddt-erp).
 
 La scelta tecnica (file di import, API, cartella sorvegliata) viene dopo. Prima si capisce se la lettura, sui *vostri* PDF, produce campi che una persona può confermare in pochi secondi.
 

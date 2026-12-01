@@ -1,7 +1,10 @@
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { canonicalPath, knowledgeCatalog } from "./knowledge";
 import {
+  absoluteUrl,
   caseStudyJsonLd,
   faqPageJsonLd,
   howToJsonLd,
@@ -13,6 +16,7 @@ import {
   SHARE_IMAGE_HEIGHT,
   SHARE_IMAGE_WIDTH,
   SMITHERY_SERVER_URL,
+  websiteJsonLd,
   YOUTUBE_URL,
 } from "./seo";
 import { catalogSitemapEntries } from "./sitemap";
@@ -89,17 +93,40 @@ describe("SEO helpers", () => {
   });
 });
 
+describe("absoluteUrl", () => {
+  it("emits the homepage with a trailing slash, matching the live canonical", () => {
+    expect(absoluteUrl("/")).toBe("https://www.frasma.org/");
+    expect(absoluteUrl("/servizi/ddt-erp")).toBe(
+      "https://www.frasma.org/servizi/ddt-erp",
+    );
+  });
+});
+
 describe("sitemap catalog entries", () => {
   it("includes hubs and canonical catalog paths", () => {
     const entries = catalogSitemapEntries("2026-08-25");
     const locs = entries.map((entry) => entry.loc);
 
+    expect(locs).toContain("https://www.frasma.org/");
+    expect(locs).not.toContain("https://www.frasma.org");
+    expect(locs).toContain("https://www.frasma.org/progetti");
     expect(locs).toContain("https://www.frasma.org/servizi");
     expect(locs).toContain("https://www.frasma.org/servizi/ddt-erp");
     expect(locs).toContain("https://www.frasma.org/casi");
     expect(locs).toContain("https://www.frasma.org/alimentare");
     expect(locs).toContain("https://www.frasma.org/llms-it.txt");
     expect(entries.every((entry) => entry.lastmod === "2026-08-25")).toBe(true);
+  });
+
+  it("uses the same homepage URL as canonical, JSON-LD, and breadcrumbs", () => {
+    const home = catalogSitemapEntries("2026-08-25").find(
+      (entry) => entry.priority === "1.0",
+    );
+
+    expect(home?.loc).toBe(absoluteUrl("/"));
+    expect(websiteJsonLd.url).toBe(absoluteUrl("/"));
+    expect(personJsonLd.url).toBe(absoluteUrl("/"));
+    expect(professionalServiceJsonLd.url).toBe(absoluteUrl("/"));
   });
 
   it("uses canonicalPath for every operational service", () => {
@@ -115,5 +142,27 @@ describe("sitemap catalog entries", () => {
     expect(SHARE_IMAGE_WIDTH).toBeGreaterThanOrEqual(100);
     expect(SHARE_IMAGE_WIDTH).toBeLessThan(300);
     expect(SHARE_IMAGE_HEIGHT).toBe(SHARE_IMAGE_WIDTH);
+  });
+});
+
+function listMarkdownFiles(dir: string): string[] {
+  return readdirSync(dir).flatMap((name) => {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) return listMarkdownFiles(path);
+    return name.endsWith(".md") ? [path] : [];
+  });
+}
+
+describe("indexable content links", () => {
+  it("does not point published copy at noindex /lp/ landings", () => {
+    const files = listMarkdownFiles(join(process.cwd(), "content"));
+
+    expect(files.length).toBeGreaterThan(0);
+
+    for (const file of files) {
+      const source = readFileSync(file, "utf8");
+      expect(source, file).not.toMatch(/\]\(\/lp\//);
+      expect(source, file).not.toMatch(/https:\/\/www\.frasma\.org\/lp\//);
+    }
   });
 });

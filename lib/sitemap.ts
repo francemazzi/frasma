@@ -2,7 +2,7 @@ import {
   EXTRA_SITEMAP_PATHS,
   indexableCatalogPaths,
 } from "./knowledge/paths";
-import { SITE_URL } from "./seo";
+import { absoluteUrl } from "./seo";
 
 export type SitemapEntry = {
   loc: string;
@@ -40,7 +40,7 @@ export function catalogSitemapEntries(lastmod: string): SitemapEntry[] {
   return paths
     .sort((a, b) => a.localeCompare(b))
     .map((path) => ({
-      loc: path === "/" ? SITE_URL : `${SITE_URL}${path}`,
+      loc: absoluteUrl(path),
       lastmod,
       changefreq: sitemapChangefreq(path),
       priority: sitemapPriority(path),

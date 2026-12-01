@@ -29,6 +29,11 @@ export const PROFILE_SAME_AS = [
   SMITHERY_SERVER_URL,
 ] as const;
 
+/**
+ * Absolute public URL for a site path.
+ * The homepage is always `https://www.frasma.org/` (trailing slash), matching
+ * the canonical the site emits and the Location of the apex → www redirect.
+ */
 export function absoluteUrl(path = "/"): string {
   if (path.startsWith("http://") || path.startsWith("https://")) {
     return path;
@@ -101,7 +106,7 @@ export const personJsonLd = {
     "Responsabile tecnico",
     "Specialista in automazione dei processi aziendali",
   ],
-  url: SITE_URL,
+  url: absoluteUrl("/"),
   image: PROFILE_IMAGE,
   telephone: CONTACT.phoneE164,
   email: CONTACT.email,
@@ -132,7 +137,7 @@ export const professionalServiceJsonLd = {
   "@type": "ProfessionalService",
   "@id": `${SITE_URL}/#business`,
   name: `${SITE_NAME} - ${OWNER_NAME}`,
-  url: SITE_URL,
+  url: absoluteUrl("/"),
   image: BRAND_LOGO_IMAGE,
   logo: BRAND_LOGO_IMAGE,
   founder: {
@@ -179,7 +184,7 @@ export const websiteJsonLd = {
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
   name: SITE_NAME,
-  url: SITE_URL,
+  url: absoluteUrl("/"),
   image: BRAND_LOGO_IMAGE,
   inLanguage: "it-IT",
   publisher: {
