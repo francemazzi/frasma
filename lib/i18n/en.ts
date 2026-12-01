@@ -489,6 +489,8 @@ export const en: Record<string, string> = {
   "catalog.wiki.searchDesc":
     "The cursor types the query, opens PROC-04, and leaves version and owner visible. Finding is the work; deciding stays with people.",
   "results.caseCta": "Open the case",
+  "results.case2.guideManufacturingSoftware":
+    "Guide: manufacturing software, ERP choice, and boundaries",
   "results.case2.guideProgrammaDdt":
     "Guide: delivery-note software — printing, ERP, or automatic reading",
   "results.case2.guideErpDdt": "Guide: ERP and delivery notes in and out",
