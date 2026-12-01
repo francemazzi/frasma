@@ -173,4 +173,4 @@ Se il ritardo è sempre lo stesso documento (bolla, preventivo, distinta), cerca
 
 ---
 
-**Autore:** Francesco Saverio Mazzi — Frasma
+**Autore:** Francesco Saverio Mazzi, Frasma

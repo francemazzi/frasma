@@ -491,6 +491,8 @@ export const it: Record<string, string> = {
   "catalog.wiki.searchDesc":
     "Il cursore digita la query, apre PROC-04 e lascia visibili versione e owner. Trovare è il lavoro; decidere resta alle persone.",
   "results.caseCta": "Apri il caso",
+  "results.case2.guideManufacturingSoftware":
+    "Guida: software manifattura, gestionale e scelta ERP",
   "results.case2.guideProgrammaDdt":
     "Guida: programma per DDT — stampa, gestionale o lettura automatica",
   "results.case2.guideErpDdt": "Guida: ERP e DDT in entrata e in uscita",

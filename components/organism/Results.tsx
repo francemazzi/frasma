@@ -72,6 +72,10 @@ const CASES: Case[] = [
     afterKey: "results.case2.after",
     guides: [
       {
+        href: "/blog/software-manifattura",
+        key: "results.case2.guideManufacturingSoftware",
+      },
+      {
         href: "/blog/programma-per-ddt-come-scegliere",
         key: "results.case2.guideProgrammaDdt",
       },

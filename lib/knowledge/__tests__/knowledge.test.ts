@@ -242,9 +242,20 @@ describe("markdownForPath", () => {
     expect(missing).toBeNull();
   });
 
+  it("links the manufacturing software guide from the manufacturing sector page", () => {
+    const sector = markdownForPath("/manifattura");
+
+    expect(sector).toContain(
+      "https://www.frasma.org/blog/software-manifattura",
+    );
+  });
+
   it("links the DDT reading guide from the manufacturing ERP case", () => {
     const study = markdownForPath("/casi/documenti-erp-manifattura");
 
+    expect(study).toContain(
+      "https://www.frasma.org/blog/software-manifattura",
+    );
     expect(study).toContain(
       "https://www.frasma.org/blog/erp-ddt-cosa-fa-il-gestionale",
     );
@@ -294,6 +305,9 @@ describe("markdownForPath", () => {
   it("links the warehouse Excel guide from operational apps", () => {
     const apps = markdownForPath("/servizi/software-operativo");
 
+    expect(apps).toContain(
+      "https://www.frasma.org/blog/software-manifattura",
+    );
     expect(apps).toContain(
       "https://www.frasma.org/blog/gestionale-magazzino-excel",
     );

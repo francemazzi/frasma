@@ -23,6 +23,8 @@ Il gestionale, se c'è, registra ordine, magazzino e fattura. Il costo del pezzo
 
 Non è «l'AI che sa il costo». Non è un secondo gestionale. E non è il [preventivo da disegno](/blog/software-preventivi-lavorazioni-meccaniche): lì si decide se prendere il lavoro e a che cifra. Qui il pezzo è già stato fatto, o sta per esserlo, e manca il costo reale.
 
+Se il dubbio precede il consuntivo (cosa deve fare il gestionale, cosa resta in CAD ed Excel, se cambiare ERP o no), la mappa più larga è [software manifattura](/blog/software-manifattura).
+
 ## Cosa si intende per software calcolo costi produzione officina
 
 La query è commerciale. In officina il lavoro è più stretto.

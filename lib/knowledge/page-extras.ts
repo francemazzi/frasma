@@ -193,6 +193,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
     ),
     articles: [
       {
+        path: "/blog/software-manifattura",
+        title: text(
+          "Software manifattura: come scegliere gestionale e strato operativo",
+          "Manufacturing software: how to choose ERP and an operational layer",
+        ),
+      },
+      {
         path: "/blog/odoo-vendite-preventivi",
         title: text(
           "Odoo preventivi in manifattura: dal disegno alla bozza, poi nel modulo Vendite",
@@ -326,8 +333,26 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
       "Field maintenance and support: from the request to a closed intervention, with technicians and suppliers in the same workflow.",
     ),
   },
+  manufacturing: {
+    articles: [
+      {
+        path: "/blog/software-manifattura",
+        title: text(
+          "Software manifattura: come scegliere gestionale, cosa resta fuori e quando non cambiare ERP",
+          "Manufacturing software: how to choose an ERP, what stays outside, and when not to replace it",
+        ),
+      },
+    ],
+  },
   "manufacturing-erp-case": {
     articles: [
+      {
+        path: "/blog/software-manifattura",
+        title: text(
+          "Software manifattura: come scegliere gestionale e strato operativo",
+          "Manufacturing software: how to choose ERP and an operational layer",
+        ),
+      },
       {
         path: "/blog/erp-ddt-cosa-fa-il-gestionale",
         title: text(
