@@ -1,12 +1,12 @@
 ---
 slug: software-calcolo-costi-produzione-officina
-title: "Software calcolo costi produzione officina: ore, materiale e setup, oltre Excel"
-seoTitle: "Software calcolo costi produzione officina | Frasma"
-seoDescription: "Oltre Excel: ore macchina, materiale, setup e lavorazioni esterne. Come si calcola il costo reale del pezzo, e chi conferma i numeri."
-excerpt: "Il costo di produzione non è il preventivo: si sommano ore macchina, materiale, setup e lavori esterni. Excel può calcolare; non è la fonte."
+title: "Come calcolare il costo reale di una commessa in officina"
+seoTitle: "Software calcolo costi produzione officina: costo reale commessa | Frasma"
+seoDescription: "Costo commessa in officina: materiale, minuti macchina, setup sul lotto e terzisti. Esempio passo passo e come un software calcolo costi produzione officina tiene insieme distinta e consuntivo."
+excerpt: "Il costo per pezzo nasce da materiale, ciclo, setup ripartito e lavori fuori: non dal preventivo al cliente."
 coverImage: /images/blog/cover-software-calcolo-costi-produzione-officina.png
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-09"
 tags:
   - intelligenza-artificiale
   - manifattura
@@ -15,141 +15,131 @@ tags:
 status: published
 ---
 
-Chi cerca un **software calcolo costi produzione officina** — o un **programma costi produzione officina meccanica** — non sta chiedendo un listino da mandare al cliente. Sta chiedendo quanto è costato *davvero* fare quel pezzo: ore macchina, materiale, setup, lavorazioni esterne. Oggi quel numero nasce su Excel, con una tariffa unica e tre voci che nessuno ha scritto.
+Chi cerca un **software calcolo costi produzione officina** di solito ha già il prezzo al cliente. Manca il **costo commessa**: quanto quel lotto ha consumato in grezzo, minuti sui centri giusti, attrezzaggio e fatture dei terzisti. Senza quel numero il margine resta una sensazione.
 
-Se il sospetto è diverso — **margini che non tornano per commessa** e voci che non si agganciano al preventivo (terzisti, setup, scarti, scostamento tra tempi preventivati e reali) — il punto di partenza è [costi nascosti officina metalmeccanica per commessa](/blog/costi-nascosti-commessa-officina-metalmeccanica). Qui, invece, si costruisce il consuntivo riga per riga.
+Sotto c'è un **esempio illustrativo**, commessa da venti flangie. Le cifre sono ipotetiche: non provengono da un cliente Frasma e non sono medie di settore. Servono solo a far scorrere i passaggi fino al **costo per pezzo** e al totale.
 
-Il gestionale, se c'è, registra ordine, magazzino e fattura. Il costo del pezzo, prima, è un lavoro di officina. Si ricostruisce. Una persona lo conferma. Poi, se serve, si importa.
+| Passaggio | Base di calcolo | Totale commessa | Costo per pezzo |
+| --- | --- | --- | --- |
+| Materiale (grezzo) | 20 pz × 25 € | 500 € | 25,00 € |
+| Setup tornitura | 60 min, costo orario macchina 50 €/h | 50 € | 2,50 € |
+| Ciclo tornitura | 20 pz × 15 min/pz, 50 €/h | 250 € | 12,50 € |
+| Setup fresatura | 30 min, 60 €/h | 30 € | 1,50 € |
+| Ciclo fresatura | 20 pz × 8 min/pz, 60 €/h | 160 € | 8,00 € |
+| Trattamento termico (terzista) | 20 pz × 8 € | 160 € | 8,00 € |
+| Rettifica esterna (terzista) | 20 pz × 5 € | 100 € | 5,00 € |
+| **Totale** | | **1 250 €** | **62,50 €** |
 
-Non è «l'AI che sa il costo». Non è un secondo gestionale. E non è il [preventivo da disegno](/blog/software-preventivi-lavorazioni-meccaniche): lì si decide se prendere il lavoro e a che cifra. Qui il pezzo è già stato fatto, o sta per esserlo, e manca il costo reale.
+Il setup non sta «nel minuto ciclo»: si accumula sul lotto e si divide per la quantità prodotta. I terzisti sono righe a parte, agganciate alla stessa commessa. Moltiplicate 62,50 € per venti pezzi e ottenete 1 250 €. Se una voce manca sul foglio, il totale è ottimistico.
 
-Se il dubbio precede il consuntivo (cosa deve fare il gestionale, cosa resta in CAD ed Excel, se cambiare ERP o no), la mappa più larga è [software manifattura](/blog/software-manifattura). Per **software produzione officina** e cosa chiedere in demo tra ERP, MES e Excel, c'è [software produzione officina](/blog/software-produzione-officina). Se invece mancano **fasi, stato lavorazioni e carico macchine** tra reparto e gestionale, partite da [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica).
+Se il sospetto è che il margine sparisce prima ancora di aprire la scheda, partite da [costi nascosti officina metalmeccanica per commessa](/blog/costi-nascosti-commessa-officina-metalmeccanica). Qui si costruisce il consuntivo riga per riga. Non è il [preventivo da disegno](/blog/software-preventivi-lavorazioni-meccaniche): lì si decide se prendere il lavoro. Qui il pezzo va in macchina o è già uscito, e serve il costo vero.
 
-## Cosa si intende per software calcolo costi produzione officina
+Se il dubbio precede il consuntivo (cosa deve fare il gestionale, cosa resta in CAD ed Excel, se cambiare ERP o no), la mappa più larga è [software manifattura](/blog/software-manifattura). Per **software produzione officina** e cosa chiedere in demo tra ERP, MES e Excel, c'è [software produzione officina](/blog/software-produzione-officina). Se mancano **fasi, stato lavorazioni e carico macchine** tra reparto e gestionale, partite da [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica).
 
-La query è commerciale. In officina il lavoro è più stretto.
+## Cosa deve fare un programma costi produzione officina meccanica
 
-Serve un flusso che, per *questa* officina, metta insieme le voci che già pagate: tempo macchina, setup, grezzo, lavori dati fuori. Poi una persona dell'ufficio tecnico o del capo officina guarda la scheda, corregge, conferma. Solo dopo quel numero è «il costo».
+La ricerca su Google è commerciale. In officina il compito è stretto: per *questa* commessa, sommare le voci che avete già pagato con tempo e denaro, con tracciabilità. Poi il capo officina o l'ufficio tecnico corregge e conferma. Solo dopo quel numero è «il costo».
 
-Tre cose che questa guida non è.
+Tre confini utili.
 
-Non è il [software preventivi lavorazioni meccaniche](/blog/software-preventivi-lavorazioni-meccaniche). Lì il disegno arriva e manca il prezzo da mandare. Qui il prezzo al cliente può già essere partito: manca quanto il pezzo è costato in casa.
+Non sostituisce il [preventivo lavorazioni meccaniche](/blog/software-preventivi-lavorazioni-meccaniche). Il prezzo mandato al cliente può essere già partito.
 
-Non è [tolleranze, revisione e ciclo](/blog/ciclo-e-revisione-non-escono-dallo-step). Quello sta a bordo macchina, quando il codice torna e il programma vecchio non si rilancia alla cieca. Il costo sta dopo: si sommano i minuti veri, non si rilancia una tariffa.
+Non risolve [tolleranze, revisione e ciclo](/blog/ciclo-e-revisione-non-escono-dallo-step) al posto del programmatore. Il costo arriva dopo i minuti veri, non prima.
 
-Non è un modulo «intelligente» dentro l'ERP. Se oggi il costo nasce su un foglio, un assistente nel gestionale non toglie quel foglio.
+Non è un modulo magico nell'ERP. Se oggi il consuntivo nasce su Excel, un'aggiunta nel gestionale non toglie il foglio finché non avete un flusso condiviso.
 
-## Il problema in officina: una tariffa, un foglio, tre voci che mancano
+## La formula (e dove si incastra il setup)
+
+In officina il costo di un lotto si legge così:
+
+`tempo lotto = (quantità × tempo ciclo per pezzo) + setup`
+
+`costo pezzo = materiale + (minuti macchina × tariffa del centro) + (setup ÷ quantità) + terzisti + indiretti che avete deciso di mettere`
+
+Il **costo orario macchina** non è uguale su tornio, centro di lavoro e rettificatrice. Una tariffa unica di officina è una media che non descrive nessun pezzo. Come costruirla, voce per voce, è in [costo orario macchina officina](/blog/costo-orario-macchina-officina).
+
+Quattro abitudini che valgono anche senza software nuovo.
+
+**Voci separate.** Materiale, macchina per operazione, setup, esterno. Un «totale pezzo» unico nasconde il buco.
+
+**Tariffa del centro che ha lavorato.** Lo stesso disegno su due macchine diverse non costa uguale sul foglio.
+
+**Memoria dell'officina.** Stesso codice e stessa revisione: la proposta parte dai rapportini precedenti, non da un ciclo da catalogo generico.
+
+**Persona che conferma.** Il gestionale registra dopo. Non inventa il consuntivo.
+
+## Errori tipici sul foglio Excel
 
 Il pezzo esce. Il costo no.
 
-Chi calcola apre Excel. Mette il materiale, moltiplica i minuti immaginati per una tariffa oraria unica, aggiunge un margine a sentimento. Il setup — attrezzaggio, primo pezzo, cambio utensili — sta nella testa di chi ha fatto la macchina. Il trattamento termico o la rettifica esterna arrivano dopo, su un'altra email, e nessuno li riaggancia alla commessa.
+Setup nella testa di chi ha attrezzato, mai in cella. Trattamento termico pagato e registrato in contabilità, non sulla commessa. Minuti preventivati moltiplicati per una tariffa unica che vale per tutto il reparto.
 
-Due errori si pagano in mesi, non in chat.
+**Voci corte.** Avete venduto sotto costo e lo notate tardi, se lo notate: ciclo più lungo, secondo attrezzaggio, lotto più piccolo del previsto.
 
-**Voci corte.** Il pezzo «torna». In macchina i minuti sono di più, il setup è stato due volte, il lavoro esterno non era in riga. Avete venduto sotto costo e lo scoprite a consuntivo, se lo scoprite.
+**Voci gonfiate.** I lavori facili sembrano cari, quelli che tengono occupato il centro costoso sembrano regalo. Nessuno dei due racconta la commessa vera.
 
-**Voci gonfiate.** Una tariffa unica su tutte le macchine. Il centro di lavoro e il trapano vecchio costano lo stesso, sul foglio. I lavori semplici sembrano cari; quelli che tengono occupato il mezzo più caro sembrano convenienti.
+In letteratura sulla stima tempi in PMI di lavorazione, Silva e colleghi (*Build-Up an Economical Tool for Machining Operations Cost Estimation*, Metals 2022) confrontano tempi stimati e reali su fresatura: il messaggio utile per voi è che la stima non è il consuntivo, non un benchmark da applicare alla vostra officina. Il paper è in fondo all'articolo.
 
-Silva e colleghi, in un [lavoro aperto su Metals](https://www.mdpi.com/2075-4701/12/7/1205), partono da lì. Nelle PMI di lavorazione, scrivono, il costo del pezzo si stima spesso solo sul materiale, oppure con un'analisi tecnica lunga e non standard. Il tempo di produzione — disegno, programmazione, setup, lavorazione, finitura — è la voce che pesa di più: tariffa dell'operatore, ammortamento della macchina, energia. Il setup, aggiungono, non è sempre definito. Nel loro test su fresatura, lo scostamento medio sui tempi di lavorazione è del **14%** in un caso e del **12%** in un altro. Sulla finitura, nel primo caso, lo scostamento arriva al **−71%**: dipende dal lavoro a mano, e il modello lo prende male.
+## Come un software tiene insieme distinta, cicli e terzisti
 
-Non è un dato Frasma e non è la vostra officina. È il motivo per cui la query esiste: il pezzo c'è, il costo no.
+Un **software calcolo costi produzione officina** utile non chiede di rifare il gestionale. Legge ciò che avete già chiuso: distinta o scheda commessa, ciclo con operazioni, rapportini o export macchina, prelievi magazzino, fatture e DDT dei terzisti. Propone righe allineate all'esempio in tabella: materiale, minuti per centro con il **costo orario macchina** giusto, setup sul lotto, esterni con fonte.
 
-## Come si calcola il costo reale di un pezzo
+Quando manca un pezzo, lo stato resta «da verificare». Non si chiude a indovinare. Chi conferma vede da dove è nata la proposta: riga magazzino, rapportino, PDF del fornitore.
 
-«Software» qui non significa un prodotto con un nome da listino. Significa un percorso con voci distinte e un'uscita controllabile.
+Il collegamento con il [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica) è pratico: stesse fasi in pianificazione e in consuntivo, stessi codici commessa. Se il ciclo vive solo in chat, il costo torna su Excel duplicato.
 
-La formula è quella dell'officina, non quella del listino. Senza cifre: si sommano.
+[Vediamolo su una tua commessa](/manifattura)
 
-- **Materiale:** grezzo che si compra o si preleva, con il sovrametallo che usate voi, non il netto del disegno.
-- **Tempo macchina:** per ogni operazione, minuti di *quella* macchina per la tariffa di *quella* macchina.
-- **Setup:** tempo per preparare, attribuito al lotto, poi spalmato sui pezzi di quel lotto. Se il lotto è uno, il setup sta intero su quel pezzo.
-- **Lavorazioni esterne:** trattamento, rettifica, saldatura data fuori. Una riga a parte, agganciata alla commessa.
-- **Indiretti:** solo quelli che avete deciso di mettere nella tariffa o a parte. Non un «più qualcosa» a occhio.
+## Proposta di costo non è ancora costo
 
-In sintesi, per un lotto:
+I minuti possono essere convincenti e sbagliati: revisione nuova con ciclo vecchio, grezzo senza sovrametallo, setup contato una volta quando in macchina ne servivano due, lavoro esterno pagato e non agganciato.
 
-`tempo lotto = (quantità × tempo ciclo) + setup`
+Chi chiude controlla fatti, non etichette: revisione del pezzo, materiale coerente con prelievo o acquisto, minuti della macchina che ha lavorato, setup e terzisti in riga o segnati come incerti.
 
-`costo pezzo = materiale + (tempi × tariffe) + (setup / quantità) + esterni + indiretti previsti`
+È la stessa disciplina di [non collegare agenti in scrittura diretta sull'ERP](/blog/non-collegare-agenti-ai-direttamente-erp): qui non c'è ancora movimento di magazzino, c'è un numero che decide se la commessa era in piedi.
 
-Chi chiude il numero deve vedere da dove è nata ogni voce. Se vede solo una cella, il controllo è un secondo calcolo a mano.
+Il banco operativo, documenti e persona che ferma il campo incerto, è quello di [l'officina intorno al modello](/blog/ai-manifattura-officina-intorno-al-modello).
 
-Quattro regole che uso.
+## Il consuntivo non è il preventivo al cliente
 
-1. **Si tengono separate le voci.** Materiale, macchina, setup, esterno. Fonderli in un «totale pezzo» perde il pezzo che manca. Se manca il DDT del trattamento, lo stato resta «da verificare». Non si completa a sentimento.
-2. **Si usa la tariffa di questa macchina.** Lo stesso particolare su un centro a cinque assi e su un tornio non costa uguale. Una tariffa unica di officina è una media che non descrive nessun pezzo. Come si costruisce quella tariffa oraria, voce per voce, è in [costo orario macchina officina](/blog/costo-orario-macchina-officina).
-3. **Si usa la memoria di questa officina.** Se il codice è già stato lavorato e la revisione torna, la proposta parte dai rapportini, non da un ciclo da catalogo. L'ho fatto così: i minuti tornano?
-4. **Una persona conferma.** Poi, se serve, il gestionale riceve il consuntivo. Il gestionale registra. Non inventa il costo.
+L'uscita di questo flusso è il costo interno. Si confronta con l'offerta solo dopo, se serve capire dove si è allargato lo scostamento.
 
-È la stessa regola di [non collegare un agente in scrittura diretta sull'ERP](/blog/non-collegare-agenti-ai-direttamente-erp), un passo a lato: qui non c'è ancora un movimento di magazzino. C'è un numero che, una volta chiuso, decide se la commessa era in piedi.
+Quando al cliente manca ancora il prezzo, il lavoro è altrove: tempi proposti, controllo umano, invio. Qui misurate un lotto che state eseguendo o avete chiuso.
 
-Il passaggio tra rapportini, materiale e lavori esterni è il contesto di [Frasma per la manifattura](/manifattura).
-
-## Una proposta di costo non è ancora il costo
-
-La tentazione è chiudere il cerchio: i minuti escono dalla macchina, il costo è pronto. In officina non funziona così, e non deve.
-
-Una proposta può essere sbagliata in modo convincente. Un tempo letto da un ciclo vecchio su una revisione nuova. Un grezzo dimensionato sulla quota esterna, senza il sovrametallo. Un setup contato una volta sola, quando in macchina si è attrezzato due volte. Un lavoro esterno pagato e mai agganciato.
-
-Chi conferma non «revisiona l'intelligenza artificiale». Controlla i fatti che, una volta chiusi, sono già costo:
-
-- il pezzo è quello, con la revisione giusta;
-- il materiale e la sezione del grezzo tornano con quanto si è prelevato o comprato;
-- i minuti sono di *questa* macchina, non di una tariffa unica;
-- setup e lavori esterni sono in riga, o restano «da verificare»;
-- i campi incerti restano incerti, non vengono riempiti per chiudere la pratica.
-
-Se il sistema mostra da dove ha preso il numero — il rapportino, la riga di magazzino, la fattura del terzista — il controllo è un confronto. Se mostra solo una cella Excel, il controllo è un secondo foglio.
-
-[Valuta il flusso di calcolo costi in manifattura](/manifattura)
-
-## Il costo calcolato non è il preventivo
-
-L'uscita di questo flusso è un consuntivo, non un'offerta.
-
-Si chiude il costo. Si confronta, se serve, con quanto era stato mandato al cliente. Se i due numeri non tornano, il problema non è «manca un programma». Manca un passaggio: il preventivo è nato a occhio, o il costo ha perso il setup.
-
-Quando il disegno arriva e manca il prezzo da spedire, il lavoro è un altro: tempi proposti, persona che conferma, poi si invia. Sta in [software preventivi lavorazioni meccaniche](/blog/software-preventivi-lavorazioni-meccaniche). Qui si misura un pezzo che si può già fare, o che è già uscito.
-
-I permessi seguono il ruolo. L'automazione legge rapportini, prelievi e fatture già chiuse, prepara la scheda, non cambia listini, non riscrive il preventivo mandato, non crea movimenti da sola. Le eccezioni restano assegnate a qualcuno, non in una conversazione.
-
-Documenti, memoria dei cicli, e una persona che ferma il numero incerto: è il banco descritto in [l'officina intorno al modello](/blog/ai-manifattura-officina-intorno-al-modello).
+Excel può restare il registro di lavoro, come nel [magazzino sul foglio](/blog/gestionale-magazzino-excel). Non è la fonte. Tre versioni del file sul desktop non sono un consuntivo.
 
 ## Questa settimana
 
-Prendi tre commesse vere, meglio se una è andata via «in pari» e una, a posteriori, era sotto i minuti. Sul tavolo tieni il foglio Excel da cui è uscito il costo, i rapportini se ci sono, e le fatture dei lavori esterni. Segna da dove sono arrivati minuti, materiale, setup. Se una voce è nata a occhio, il problema non è «manca il software». Manca un flusso: proposta, dubbio, conferma, consuntivo.
+Prendete tre commesse chiuse. Una che «andava bene», una dove il reparto ha tirato più ore del previsto, una con terzisti. Sul tavolo: foglio costi, rapportini, fatture esterne. Segnate quali voci sono nate da documenti e quali a occhio. Se il setup non è in nessuna riga, il problema è il flusso, non la mancanza di un nome prodotto.
 
-Se rapportini, prelievi e fatture dei terzisti si copiano ancora a mano tra email, PDF ed Excel, il racconto più vicino — documenti letti, persona che conferma, poi gestionale — è il caso [Documenti ERP e preventivi manifatturieri](/casi/documenti-erp-manifattura).
+Se rapportini e PDF fornitori viaggiano ancora a mano tra email ed Excel, il racconto più vicino è [Documenti ERP e preventivi manifatturieri](/casi/documenti-erp-manifattura).
 
 ## FAQ
 
 ### Un software di calcolo costi sostituisce chi chiude i consuntivi?
 
-No. Sostituisce il copia-incolla sulle voci già viste e sui campi leggibili. Chi chiude il costo continua a confermare, a recuperare il setup mancante e a decidere cosa entra nella tariffa. La responsabilità del numero che finisce in commessa resta umana.
+No. Accelera l'aggancio delle voci leggibili. Chi ha il ruolo conferma, recupera setup mancanti e decide cosa entra nella tariffa. La responsabilità del numero in commessa resta umana.
 
 ### Excel può restare il programma costi produzione officina meccanica?
 
-Può restare il registro di lavoro, come per il [magazzino sul foglio](/blog/gestionale-magazzino-excel). Non è la fonte. Un foglio con una tariffa unica e tre versioni sul desktop non è un costo. È una conversazione. Si tiene un registro, si conferma, si importa nel gestionale già in uso.
+Sì, come foglio di lavoro controllato. Serve separazione delle voci, tariffa per centro e tracciamento terzisti. Poi, se serve, import nel gestionale già in uso.
 
 ### I costi finiscono da soli nel gestionale?
 
-No. Il sistema propone voci e totale. Una persona conferma. Poi si importa nel gestionale già in uso, sul tracciato che quel gestionale accetta. Non si apre una scrittura diretta e non si sostituisce Mago, TeamSystem o Danea.
+No. Proposta, conferma, import sul tracciato che il gestionale accetta. Nessuna scrittura automatica che sostituisce Mago, TeamSystem o Danea.
 
-### Cosa si fa se manca il setup o il lavoro esterno?
+### Cosa fare se manca il setup o il terzista?
 
-Si marca «da verificare». Non si completa a indovinare. Il rapportino, il prelievo e, se c'è, la fattura del terzista restano agganciati alla riga, così chi controlla vede la fonte.
+Segnare «da verificare» e tenere la fonte agganciata alla riga. Non riempire per chiudere la pratica.
 
-### Da dove si parte, in pratica?
+### Da dove si parte in pratica?
 
-Da un insieme piccolo di commesse reali e dall'elenco di ciò che già mettete nel costo: materiale, operazioni, minuti, setup, esterni. Si misura cosa la proposta ricostruisce e cosa no. Si tiene la persona nel punto di conferma. Si decide se allargare. Il contesto operativo è [Frasma per la manifattura](/manifattura); i percorsi di servizio stanno in [servizi](/servizi).
+Poche commesse reali, elenco delle voci che già mettete nel costo, una persona al punto di conferma. Il contesto operativo è [Frasma per la manifattura](/manifattura).
 
-Se in ufficio i costi si digitano ancora a mano dai rapportini, si può partire da lì: poche commesse, le voci giuste, una persona che conferma prima del consuntivo.
-
-[Valuta il flusso di calcolo costi in manifattura](/manifattura)
+[Vediamolo su una tua commessa](/manifattura)
 
 ---
 
-**Fonti:** Silva, Sousa, Pinto, Ferreira, Pereira, *Build-Up an Economical Tool for Machining Operations Cost Estimation*, Metals 12(7):1205, 2022, <https://www.mdpi.com/2075-4701/12/7/1205>. Il paper valida uno strumento di stima tempi e costo su fresatura, in un contesto di PMI, confrontando i tempi stimati con quelli reali. Non è un dato della vostra officina. In caso di differenza tra questo articolo e il testo originale, prevale il paper.
+**Fonti:** Silva, Sousa, Pinto, Ferreira, Pereira, *Build-Up an Economical Tool for Machining Operations Cost Estimation*, Metals 12(7):1205, 2022, <https://www.mdpi.com/2075-4701/12/7/1205>. Il paper valida uno strumento di stima tempi e costo su fresatura in contesto PMI, confrontando stime e tempi reali. Non descrive la vostra officina. In caso di differenza tra questo articolo e il testo originale, prevale il paper.
 
-**Autore:** Francesco Saverio Mazzi — Frasma
+**Autore:** Francesco Saverio Mazzi, Frasma
