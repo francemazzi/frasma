@@ -505,6 +505,8 @@ export const it: Record<string, string> = {
     "Guida: software calcolo costi produzione officina",
   "results.case2.guideMachineRate":
     "Guida: costo orario macchina officina e CNC",
+  "results.case2.guideProductionShopSoftware":
+    "Guida: software produzione officina — come scegliere",
   "results.case2.guideProductionPlanning":
     "Guida: software gestione produzione meccanica",
   "results.case2.guideProductionCycle":
@@ -525,6 +527,8 @@ export const it: Record<string, string> = {
     "Guida: calcolo dei costi di produzione in officina, oltre Excel",
   "results.featuredGuideMachineRate":
     "Guida: costo orario macchina utensile, ore produttive e setup",
+  "results.featuredGuideProductionShopSoftware":
+    "Guida: software produzione officina — gestionale, MES e Excel",
   "results.featuredGuideProductionPlanning":
     "Guida: gestione produzione in officina meccanica — commesse, carico e avanzamento",
   "results.featuredGuideProductionCycle":
