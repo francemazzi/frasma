@@ -214,6 +214,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         ),
       },
       {
+        path: "/blog/software-produzione-officina",
+        title: text(
+          "Software produzione officina: come scegliere tra gestionale, MES e Excel",
+          "Shop production software: how to choose ERP modules, MES, and Excel",
+        ),
+      },
+      {
         path: "/blog/software-gestione-produzione-meccanica",
         title: text(
           "Software gestione produzione meccanica: commesse, carico macchine e avanzamento",
@@ -349,6 +356,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
           "Manufacturing software: how to choose an ERP, what stays outside, and when not to replace it",
         ),
       },
+      {
+        path: "/blog/software-produzione-officina",
+        title: text(
+          "Software produzione officina: come scegliere tra gestionale, MES e Excel",
+          "Shop production software: how to choose ERP modules, MES, and Excel",
+        ),
+      },
     ],
   },
   "manufacturing-erp-case": {
@@ -428,6 +442,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         title: text(
           "Costo orario macchina officina: ammortamento, ore produttive e setup",
           "Shop machine hourly rate: depreciation, productive hours, and setup",
+        ),
+      },
+      {
+        path: "/blog/software-produzione-officina",
+        title: text(
+          "Software produzione officina: come scegliere tra gestionale, MES e Excel",
+          "Shop production software: how to choose ERP modules, MES, and Excel",
         ),
       },
       {

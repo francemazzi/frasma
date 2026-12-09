@@ -503,6 +503,8 @@ export const en: Record<string, string> = {
     "Guide: how to calculate the real cost of a shop job",
   "results.case2.guideMachineRate":
     "Guide: shop machine hourly rate and CNC",
+  "results.case2.guideProductionShopSoftware":
+    "Guide: shop production software — how to choose",
   "results.case2.guideProductionPlanning":
     "Guide: machining production management software",
   "results.case2.guideProductionCycle":
@@ -523,6 +525,8 @@ export const en: Record<string, string> = {
     "Guide: how to calculate the real cost of a shop job",
   "results.featuredGuideMachineRate":
     "Guide: machine hourly rate, productive hours, and setup",
+  "results.featuredGuideProductionShopSoftware":
+    "Guide: shop production software — ERP modules, MES, and Excel",
   "results.featuredGuideProductionPlanning":
     "Guide: machining production — jobs, machine load, and shop-floor progress",
   "results.featuredGuideProductionCycle":

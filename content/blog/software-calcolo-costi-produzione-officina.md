@@ -34,7 +34,7 @@ Il setup non sta «nel minuto ciclo»: si accumula sul lotto e si divide per la 
 
 Se il sospetto è che il margine sparisce prima ancora di aprire la scheda, partite da [costi nascosti officina metalmeccanica per commessa](/blog/costi-nascosti-commessa-officina-metalmeccanica). Qui si costruisce il consuntivo riga per riga. Non è il [preventivo da disegno](/blog/software-preventivi-lavorazioni-meccaniche): lì si decide se prendere il lavoro. Qui il pezzo va in macchina o è già uscito, e serve il costo vero.
 
-Per distinta, fasi e avanzamento tra ufficio e reparto, tenete a portata [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica). La mappa più larga su gestionali, CAD ed Excel resta in [software manifattura](/blog/software-manifattura).
+Se il dubbio precede il consuntivo (cosa deve fare il gestionale, cosa resta in CAD ed Excel, se cambiare ERP o no), la mappa più larga è [software manifattura](/blog/software-manifattura). Per **software produzione officina** e cosa chiedere in demo tra ERP, MES e Excel, c'è [software produzione officina](/blog/software-produzione-officina). Se mancano **fasi, stato lavorazioni e carico macchine** tra reparto e gestionale, partite da [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica).
 
 ## Cosa deve fare un programma costi produzione officina meccanica
 
