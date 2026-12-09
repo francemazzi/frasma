@@ -146,4 +146,4 @@ Il **costo** e il **margine** sono guide e flussi distinti: [calcolo costi produ
 
 ---
 
-**Autore:** Francesco Saverio Mazzi — Frasma
+**Autore:** Francesco Saverio Mazzi, Frasma
