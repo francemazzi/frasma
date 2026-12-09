@@ -248,6 +248,9 @@ describe("markdownForPath", () => {
     expect(sector).toContain(
       "https://www.frasma.org/blog/software-manifattura",
     );
+    expect(sector).toContain(
+      "https://www.frasma.org/blog/software-produzione-officina",
+    );
   });
 
   it("links the DDT reading guide from the manufacturing ERP case", () => {
@@ -292,6 +295,9 @@ describe("markdownForPath", () => {
     expect(study).toContain(
       "https://www.frasma.org/blog/ciclo-produttivo-officina-meccanica",
     );
+    expect(study).toContain(
+      "https://www.frasma.org/blog/software-produzione-officina",
+    );
   });
 
   it("links the shop production costing guide from on-premise AI", () => {
@@ -325,6 +331,9 @@ describe("markdownForPath", () => {
     );
     expect(apps).toContain(
       "https://www.frasma.org/blog/ciclo-produttivo-officina-meccanica",
+    );
+    expect(apps).toContain(
+      "https://www.frasma.org/blog/software-produzione-officina",
     );
   });
 

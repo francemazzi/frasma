@@ -96,6 +96,10 @@ const CASES: Case[] = [
         key: "results.case2.guideMachineRate",
       },
       {
+        href: "/blog/software-produzione-officina",
+        key: "results.case2.guideProductionShopSoftware",
+      },
+      {
         href: "/blog/software-gestione-produzione-meccanica",
         key: "results.case2.guideProductionPlanning",
       },
@@ -374,6 +378,14 @@ export default function Results() {
             className="underline-offset-2 hover:text-accent hover:underline"
           >
             {t("results.featuredGuideMachineRate")}
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-[14px] text-ink-soft">
+          <Link
+            href="/blog/software-produzione-officina"
+            className="underline-offset-2 hover:text-accent hover:underline"
+          >
+            {t("results.featuredGuideProductionShopSoftware")}
           </Link>
         </p>
         <p className="mt-2 text-center text-[14px] text-ink-soft">
