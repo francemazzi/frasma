@@ -244,8 +244,8 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
       {
         path: "/blog/software-calcolo-costi-produzione-officina",
         title: text(
-          "Software calcolo costi produzione officina: ore, materiale e setup, oltre Excel",
-          "Shop production costing software: machine hours, material, and setup, beyond Excel",
+          "Come calcolare il costo reale di una commessa in officina",
+          "How to calculate the real cost of a shop job",
         ),
       },
     ],
@@ -310,8 +310,8 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
       {
         path: "/blog/software-calcolo-costi-produzione-officina",
         title: text(
-          "Software calcolo costi produzione officina: ore, materiale e setup, oltre Excel",
-          "Shop production costing software: machine hours, material, and setup, beyond Excel",
+          "Come calcolare il costo reale di una commessa in officina",
+          "How to calculate the real cost of a shop job",
         ),
       },
     ],
@@ -419,8 +419,8 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
       {
         path: "/blog/software-calcolo-costi-produzione-officina",
         title: text(
-          "Software calcolo costi produzione officina: ore, materiale e setup, oltre Excel",
-          "Shop production costing software: machine hours, material, and setup, beyond Excel",
+          "Come calcolare il costo reale di una commessa in officina",
+          "How to calculate the real cost of a shop job",
         ),
       },
       {

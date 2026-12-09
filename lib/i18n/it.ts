@@ -502,7 +502,7 @@ export const it: Record<string, string> = {
     "Guida: computer per intelligenza artificiale in locale",
   "results.case2.guideIncoming": "Guida: registrazione dei DDT in entrata",
   "results.case2.guideCosting":
-    "Guida: software calcolo costi produzione officina",
+    "Guida: come calcolare il costo reale di una commessa in officina",
   "results.case2.guideMachineRate":
     "Guida: costo orario macchina officina e CNC",
   "results.case2.guideProductionPlanning":
@@ -522,7 +522,7 @@ export const it: Record<string, string> = {
   "results.featuredGuideIncoming":
     "Guida: registrazione dei DDT in entrata — controlli, ordine, differenze di quantità",
   "results.featuredGuideCosting":
-    "Guida: calcolo dei costi di produzione in officina, oltre Excel",
+    "Guida: come calcolare il costo reale di una commessa in officina",
   "results.featuredGuideMachineRate":
     "Guida: costo orario macchina utensile, ore produttive e setup",
   "results.featuredGuideProductionPlanning":

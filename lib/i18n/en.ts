@@ -500,7 +500,7 @@ export const en: Record<string, string> = {
     "Guide: on-premise AI computer hardware",
   "results.case2.guideIncoming": "Guide: registering incoming delivery notes",
   "results.case2.guideCosting":
-    "Guide: shop production costing software",
+    "Guide: how to calculate the real cost of a shop job",
   "results.case2.guideMachineRate":
     "Guide: shop machine hourly rate and CNC",
   "results.case2.guideProductionPlanning":
@@ -520,7 +520,7 @@ export const en: Record<string, string> = {
   "results.featuredGuideIncoming":
     "Guide: registering incoming delivery notes — checks, order matching, quantity differences",
   "results.featuredGuideCosting":
-    "Guide: production costing on the shop floor, beyond Excel",
+    "Guide: how to calculate the real cost of a shop job",
   "results.featuredGuideMachineRate":
     "Guide: machine hourly rate, productive hours, and setup",
   "results.featuredGuideProductionPlanning":
