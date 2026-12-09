@@ -507,6 +507,8 @@ export const it: Record<string, string> = {
     "Guida: costo orario macchina officina e CNC",
   "results.case2.guideProductionPlanning":
     "Guida: software gestione produzione meccanica",
+  "results.case2.guideProductionCycle":
+    "Guida: ciclo produttivo officina meccanica",
   "results.case2.guideHiddenCosts":
     "Guida: costi nascosti per commessa in officina metalmeccanica",
   "results.case2.guideSteelQuotes":
@@ -525,6 +527,8 @@ export const it: Record<string, string> = {
     "Guida: costo orario macchina utensile, ore produttive e setup",
   "results.featuredGuideProductionPlanning":
     "Guida: gestione produzione in officina meccanica — commesse, carico e avanzamento",
+  "results.featuredGuideProductionCycle":
+    "Guida: ciclo produttivo in officina — fasi, stato lavorazioni e carico macchine",
   "results.featuredGuideHiddenCosts":
     "Guida: costi nascosti per commessa — terzisti, tempi e margine",
   "results.featuredGuideSteelQuotes":

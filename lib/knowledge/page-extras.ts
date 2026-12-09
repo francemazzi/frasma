@@ -221,6 +221,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         ),
       },
       {
+        path: "/blog/ciclo-produttivo-officina-meccanica",
+        title: text(
+          "Ciclo produttivo officina meccanica: fasi, stato lavorazioni e carico macchine",
+          "Mechanical shop production cycle: phases, work status, and machine load",
+        ),
+      },
+      {
         path: "/blog/odoo-produzione-distinta-base",
         title: text(
           "Odoo produzione e distinta base: da CAD a MRP con controllo prima del carico",
@@ -428,6 +435,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         title: text(
           "Software gestione produzione meccanica: commesse, carico macchine e avanzamento",
           "Machining production management software: jobs, machine load, and shop-floor progress",
+        ),
+      },
+      {
+        path: "/blog/ciclo-produttivo-officina-meccanica",
+        title: text(
+          "Ciclo produttivo officina meccanica: fasi, stato lavorazioni e carico macchine",
+          "Mechanical shop production cycle: phases, work status, and machine load",
         ),
       },
       {

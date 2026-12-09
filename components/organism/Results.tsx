@@ -100,6 +100,10 @@ const CASES: Case[] = [
         key: "results.case2.guideProductionPlanning",
       },
       {
+        href: "/blog/ciclo-produttivo-officina-meccanica",
+        key: "results.case2.guideProductionCycle",
+      },
+      {
         href: "/blog/costi-nascosti-commessa-officina-metalmeccanica",
         key: "results.case2.guideHiddenCosts",
       },
@@ -378,6 +382,14 @@ export default function Results() {
             className="underline-offset-2 hover:text-accent hover:underline"
           >
             {t("results.featuredGuideProductionPlanning")}
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-[14px] text-ink-soft">
+          <Link
+            href="/blog/ciclo-produttivo-officina-meccanica"
+            className="underline-offset-2 hover:text-accent hover:underline"
+          >
+            {t("results.featuredGuideProductionCycle")}
           </Link>
         </p>
         <p className="mt-2 text-center text-[14px] text-ink-soft">

@@ -136,7 +136,7 @@ Senza cambiare gestionale:
 4. **Segnate i passaggi fuori dal gestionale** (email, Excel, telefonate, conteggi).
 5. **Decidete cosa deve restare umano** per forza; il resto è candidato a preparazione automatica con conferma.
 
-Se il collo è sul passivo, la checklist operativa è in [registrazione DDT in entrata](/blog/registrazione-ddt-in-entrata). Se volete capire come si integrano agenti e documenti in azienda, c'è la mappa [agenti AI per aziende](/blog/agenti-ai-per-aziende).
+Se il collo è sul passivo, la checklist operativa è in [registrazione DDT in entrata](/blog/registrazione-ddt-in-entrata). Se volete capire come si integrano agenti e documenti in azienda, c'è la mappa [agenti AI per aziende](/blog/agenti-ai-per-aziende). Per **fasi, ciclo di lavorazione e stato in reparto** tra disegno e gestionale, vedi [ciclo produttivo officina meccanica](/blog/ciclo-produttivo-officina-meccanica).
 
 ## FAQ
 

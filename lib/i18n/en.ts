@@ -505,6 +505,8 @@ export const en: Record<string, string> = {
     "Guide: shop machine hourly rate and CNC",
   "results.case2.guideProductionPlanning":
     "Guide: machining production management software",
+  "results.case2.guideProductionCycle":
+    "Guide: mechanical shop production cycle",
   "results.case2.guideHiddenCosts":
     "Guide: hidden costs per job in a machining shop",
   "results.case2.guideSteelQuotes":
@@ -523,6 +525,8 @@ export const en: Record<string, string> = {
     "Guide: machine hourly rate, productive hours, and setup",
   "results.featuredGuideProductionPlanning":
     "Guide: machining production — jobs, machine load, and shop-floor progress",
+  "results.featuredGuideProductionCycle":
+    "Guide: shop production cycle — phases, work status, and machine load",
   "results.featuredGuideHiddenCosts":
     "Guide: hidden costs per job — subcontractors, time, and margin",
   "results.featuredGuideSteelQuotes":
