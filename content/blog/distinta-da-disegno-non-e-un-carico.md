@@ -1,8 +1,8 @@
 ---
 slug: distinta-da-disegno-non-e-un-carico
 title: "La distinta base da un disegno non è un carico nel gestionale"
-seoTitle: "Distinta base da disegno CAD, senza import cieco | Frasma"
-seoDescription: "Il cliente manda il complessivo senza i particolari. La distinta si ricostruisce in ufficio tecnico; il gestionale riceve i codici già confermati."
+seoTitle: "Distinta base da disegno: scomposizione e conferma | Frasma"
+seoDescription: "Il cliente manda solo il complessivo: come ricostruire la distinta in ufficio tecnico e caricare codici e quantità nel gestionale solo dopo conferma."
 excerpt: "Scomporre un assieme in particolari e codici è lavoro di ufficio tecnico. Il gestionale registra dopo, un minuto ad articolo, quando qualcuno ha già confermato."
 coverImage: /images/blog/cover-distinta-da-disegno.png
 publishedAt: "2026-10-22"
