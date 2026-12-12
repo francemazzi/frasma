@@ -137,4 +137,4 @@ Se manuali e rapportini non devono uscire dalla rete, modelli e indice restano o
 
 **Fonti:** Kang & Park, *IoT Data Foundation for Predictive Maintenance in SMEs*, Systems 2022, <https://www.mdpi.com/2079-8954/14/5/515>. DETECTA 2.0, arXiv:2405.15832, <https://arxiv.org/abs/2405.15832>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
 
-**Autore:** Francesco Saverio Mazzi — Frasma
+**Autore:** Francesco Saverio Mazzi, Frasma

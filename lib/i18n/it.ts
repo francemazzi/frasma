@@ -500,6 +500,10 @@ export const it: Record<string, string> = {
   "results.case2.guideAgents": "Guida: agenti AI per aziende",
   "results.case2.guideLocalHardware":
     "Guida: computer per intelligenza artificiale in locale",
+  "results.case2.guideOnPremEnterprise":
+    "Guida: AI on-premise in azienda — locale vs cloud e dati",
+  "results.case2.guideQuoteActualVariance":
+    "Guida: scostamento preventivo e consuntivo in officina",
   "results.case2.guideIncoming": "Guida: registrazione dei DDT in entrata",
   "results.case2.guideCosting":
     "Guida: come calcolare il costo reale di una commessa in officina",
@@ -513,6 +517,10 @@ export const it: Record<string, string> = {
     "Guida: ciclo produttivo officina meccanica",
   "results.case2.guideHiddenCosts":
     "Guida: costi nascosti per commessa in officina metalmeccanica",
+  "results.case4.guideMaintenanceReports":
+    "Guida: rapportini di intervento manutenzione",
+  "results.case4.guidePredictiveMaintenance":
+    "Guida: manutenzione predittiva — dati prima del modello",
   "results.case2.guideSteelQuotes":
     "Guida: software preventivi carpenteria metallica",
   "results.case2.guideOdooBom":
@@ -533,6 +541,12 @@ export const it: Record<string, string> = {
     "Guida: gestione produzione in officina meccanica — commesse, carico e avanzamento",
   "results.featuredGuideProductionCycle":
     "Guida: ciclo produttivo in officina — fasi, stato lavorazioni e carico macchine",
+  "results.featuredGuideQuoteActualVariance":
+    "Guida: scostamento tempi lavorazione — preventivo vs consuntivo",
+  "results.featuredGuideOnPremEnterprise":
+    "Guida: AI on-premise aziendale per PMI manifatturiere",
+  "results.featuredGuideMaintenanceReports":
+    "Guida: rapportini intervento e gestione richieste tecnici",
   "results.featuredGuideHiddenCosts":
     "Guida: costi nascosti per commessa — terzisti, tempi e margine",
   "results.featuredGuideSteelQuotes":
