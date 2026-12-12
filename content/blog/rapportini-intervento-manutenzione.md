@@ -135,6 +135,6 @@ Se manuali e rapportini non devono uscire dalla rete, modelli e indice restano o
 
 ---
 
-**Fonti:** Kang & Park, *IoT Data Foundation for Predictive Maintenance in SMEs*, Systems 2022, <https://www.mdpi.com/2079-8954/14/5/515>. DETECTA 2.0, arXiv:2405.15832, <https://arxiv.org/abs/2405.15832>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
+**Fonti:** Kang, Y., and Park, D., *Operational Data Foundation Framework for Smart Manufacturing in SMEs: Field Implementation and Evaluation*, Systems 2026, 14(5), 515, <https://www.mdpi.com/2079-8954/14/5/515>. Huertas-García, Á., et al., *DETECTA 2.0: Research into non-intrusive methodologies supported by Industry 4.0 enabling technologies for predictive and cyber-secure maintenance in SMEs*, arXiv:2405.15832, 2024, <https://arxiv.org/abs/2405.15832>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
 
 **Autore:** Francesco Saverio Mazzi, Frasma

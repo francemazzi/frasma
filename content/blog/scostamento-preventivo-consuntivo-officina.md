@@ -159,6 +159,6 @@ Può preparare bozze da rapportini o da export macchina e evidenziare anomalie. 
 
 ---
 
-**Fonti:** Silva, M. R., et al., *Build-Up an Economical Tool for Machining Operations Cost Estimation*, Metals 2022, <https://www.mdpi.com/2075-4701/12/7/1205>. Panko, R., *What We Don't Know About Spreadsheet Errors Today*, arXiv:1602.02601, <https://arxiv.org/abs/1602.02601>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
+**Fonti:** Silva, F. J. G., et al., *Build-Up an Economical Tool for Machining Operations Cost Estimation*, Metals 2022, 12(7), 1205, <https://www.mdpi.com/2075-4701/12/7/1205>. Panko, R., *What We Don't Know About Spreadsheet Errors Today: The Facts, Why We Don't Believe Them, and What We Need to Do*, arXiv:1602.02601, 2016, <https://arxiv.org/abs/1602.02601>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
 
 **Autore:** Francesco Saverio Mazzi, Frasma

@@ -151,6 +151,6 @@ Stesso registro di conferma: bozze da documenti verso commessa e consuntivo sono
 
 ---
 
-**Fonti:** Yuan et al., *LLM Inference Unveiled: Survey and Roofline Model Insights*, arXiv:2402.16363, <https://arxiv.org/abs/2402.16363>. Belcak et al., *Small Language Models are the Future of Agentic AI*, arXiv:2506.02153, <https://arxiv.org/abs/2506.02153>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
+**Fonti:** Yuan, Z., et al., *LLM Inference Unveiled: Survey and Roofline Model Insights*, arXiv:2402.16363, 2024, <https://arxiv.org/abs/2402.16363>. Belcak, P., et al., *Small Language Models are the Future of Agentic AI*, arXiv:2506.02153, 2025, <https://arxiv.org/abs/2506.02153>. In caso di differenza tra questo articolo e le fonti, prevalgono i testi originali.
 
 **Autore:** Francesco Saverio Mazzi, Frasma
