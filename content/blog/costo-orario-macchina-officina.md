@@ -165,7 +165,7 @@ Basta finché una persona controlla versioni e voci. Quando le tariffe devono al
 
 ### Cosa c'entra con il preventivo al cliente?
 
-Il preventivo usa tempi e tariffe (o prezzi di vendita derivati). Il costo orario macchina è il lato interno. Multiplicare minuti per una tariffa unica senza questo passaggio è il motivo per cui [preventivi lavorazioni meccaniche](/blog/software-preventivi-lavorazioni-meccaniche) e consuntivo non si parlano.
+Il preventivo usa tempi e tariffe (o prezzi di vendita derivati). Il costo orario macchina è il lato interno. Multiplicare minuti per una tariffa unica senza questo passaggio è il motivo per cui [preventivi lavorazioni meccaniche](/blog/software-preventivi-lavorazioni-meccaniche) e consuntivo non si parlano. Per il confronto preventivo-consuntivo per commessa, vedi [scostamento tempi lavorazione officina](/blog/scostamento-preventivo-consuntivo-officina).
 
 Da un elenco piccolo di centri e delle voci che già pagate: si misura se la tariffa in uso è aggiornata o se il consuntivo ha sempre torto sulla stessa macchina. Il contesto operativo è [Frasma per la manifattura](/manifattura); i percorsi di servizio stanno in [servizi](/servizi).
 

@@ -308,6 +308,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         ),
       },
       {
+        path: "/blog/ai-locale-azienda-on-premise",
+        title: text(
+          "AI on-premise in azienda: locale vs cloud, dati e limiti per PMI",
+          "On-premise enterprise AI: local vs cloud, data, and SME limits",
+        ),
+      },
+      {
         path: "/blog/erp-ddt-cosa-fa-il-gestionale",
         title: text(
           "ERP e DDT: cosa fa il gestionale, cosa resta manuale e dove si perde tempo",
@@ -346,6 +353,22 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
       "Manutenzione e assistenza sul campo: dalla richiesta all'intervento chiuso, con tecnici e fornitori nello stesso flusso.",
       "Field maintenance and support: from the request to a closed intervention, with technicians and suppliers in the same workflow.",
     ),
+    articles: [
+      {
+        path: "/blog/rapportini-intervento-manutenzione",
+        title: text(
+          "Rapportini di intervento manutenzione: da richiesta a ticket, ore e fattura",
+          "Maintenance intervention reports: from request to ticket, hours, and invoice",
+        ),
+      },
+      {
+        path: "/blog/manutenzione-predittiva-dati-prima-del-modello",
+        title: text(
+          "Manutenzione predittiva: dati e processo prima del modello",
+          "Predictive maintenance: data and process before the model",
+        ),
+      },
+    ],
   },
   manufacturing: {
     articles: [
@@ -361,6 +384,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         title: text(
           "Software produzione officina: come scegliere tra gestionale, MES e Excel",
           "Shop production software: how to choose ERP modules, MES, and Excel",
+        ),
+      },
+      {
+        path: "/blog/scostamento-preventivo-consuntivo-officina",
+        title: text(
+          "Scostamento preventivo e consuntivo: tempi ciclo, attrezzaggio e commessa",
+          "Quote vs actual variance: cycle times, setup, and job costing",
         ),
       },
     ],

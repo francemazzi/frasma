@@ -67,6 +67,8 @@ Non serve un digital twin. Serve un perimetro piccolo e misurabile.
 
 Se in parallelo stai valutando interconnessione o hardware, l'[iperammortamento](/blog/iperammortamento-2026) riguarda beni e software collegati a un sistema. Non sostituisce la mappa di cui sopra. Il bando non sistema un sensore che perde i pacchetti.
 
+Prima di parlare di modelli, molte officine hanno bisogno di **storico interventi** leggibile: richiesta, rapportino, ore e ricambi. Il filo operativo è in [rapportini di intervento manutenzione](/blog/rapportini-intervento-manutenzione); il percorso Frasma è su [manutenzione](/manutenzione).
+
 ## FAQ
 
 ### Abbiamo già i sensori sulla macchina. Ci manca solo l'AI?

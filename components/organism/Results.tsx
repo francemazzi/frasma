@@ -88,6 +88,10 @@ const CASES: Case[] = [
         key: "results.case2.guideLocalHardware",
       },
       {
+        href: "/blog/ai-locale-azienda-on-premise",
+        key: "results.case2.guideOnPremEnterprise",
+      },
+      {
         href: "/blog/software-calcolo-costi-produzione-officina",
         key: "results.case2.guideCosting",
       },
@@ -110,6 +114,10 @@ const CASES: Case[] = [
       {
         href: "/blog/costi-nascosti-commessa-officina-metalmeccanica",
         key: "results.case2.guideHiddenCosts",
+      },
+      {
+        href: "/blog/scostamento-preventivo-consuntivo-officina",
+        key: "results.case2.guideQuoteActualVariance",
       },
       {
         href: "/blog/software-preventivi-carpenteria-metallica",
@@ -140,6 +148,16 @@ const CASES: Case[] = [
     m2lKey: "results.case4.m2l",
     beforeKey: "results.case4.before",
     afterKey: "results.case4.after",
+    guides: [
+      {
+        href: "/blog/rapportini-intervento-manutenzione",
+        key: "results.case4.guideMaintenanceReports",
+      },
+      {
+        href: "/blog/manutenzione-predittiva-dati-prima-del-modello",
+        key: "results.case4.guidePredictiveMaintenance",
+      },
+    ],
   },
   {
     idx: 3,
@@ -410,6 +428,30 @@ export default function Results() {
             className="underline-offset-2 hover:text-accent hover:underline"
           >
             {t("results.featuredGuideHiddenCosts")}
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-[14px] text-ink-soft">
+          <Link
+            href="/blog/scostamento-preventivo-consuntivo-officina"
+            className="underline-offset-2 hover:text-accent hover:underline"
+          >
+            {t("results.featuredGuideQuoteActualVariance")}
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-[14px] text-ink-soft">
+          <Link
+            href="/blog/ai-locale-azienda-on-premise"
+            className="underline-offset-2 hover:text-accent hover:underline"
+          >
+            {t("results.featuredGuideOnPremEnterprise")}
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-[14px] text-ink-soft">
+          <Link
+            href="/blog/rapportini-intervento-manutenzione"
+            className="underline-offset-2 hover:text-accent hover:underline"
+          >
+            {t("results.featuredGuideMaintenanceReports")}
           </Link>
         </p>
         <p className="mt-2 text-center text-[14px] text-ink-soft">
