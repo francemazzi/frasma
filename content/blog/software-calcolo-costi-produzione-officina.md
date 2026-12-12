@@ -1,8 +1,8 @@
 ---
 slug: software-calcolo-costi-produzione-officina
 title: "Come calcolare il costo reale di una commessa in officina"
-seoTitle: "Software calcolo costi produzione officina: costo reale commessa | Frasma"
-seoDescription: "Costo commessa in officina: materiale, minuti macchina, setup sul lotto e terzisti. Esempio passo passo e come un software calcolo costi produzione officina tiene insieme distinta e consuntivo."
+seoTitle: "Software calcolo costi produzione officina: esempio | Frasma"
+seoDescription: "Esempio con cifre su una commessa: grezzo, setup, minuti macchina e terzisti. Come un software costi produzione officina allinea distinta e consuntivo."
 excerpt: "Il costo per pezzo nasce da materiale, ciclo, setup ripartito e lavori fuori: non dal preventivo al cliente."
 coverImage: /images/blog/cover-software-calcolo-costi-produzione-officina.png
 publishedAt: "2026-11-02"

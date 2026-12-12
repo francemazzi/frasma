@@ -1,8 +1,8 @@
 ---
 slug: lettura-automatica-ddt
 title: "Lettura automatica dei DDT: cosa estrarre da PDF e email, e chi conferma"
-seoTitle: "Lettura automatica DDT da PDF o email | Frasma"
-seoDescription: "Come funziona la lettura automatica dei DDT: campi da estrarre, controllo umano prima dell'import in Mago o TeamSystem, limiti e da dove partire."
+seoTitle: "Lettura automatica DDT: campi, revisione, import | Frasma"
+seoDescription: "Campi da estrarre da PDF e email, come funziona l'estrazione, chi conferma prima di Mago o TeamSystem, limiti tipici e primo passo da fare in azienda."
 excerpt: "La lettura automatica dei DDT non è un OCR magico: estrae i campi, segnala i dubbi e chiede a una persona di confermare prima dell'import."
 coverImage: /images/blog/cover-lettura-automatica-ddt.png
 publishedAt: "2026-10-22"

@@ -1,8 +1,8 @@
 ---
 slug: erp-ddt-cosa-fa-il-gestionale
 title: "ERP e DDT: cosa fa il gestionale, cosa resta manuale e dove si perde tempo"
-seoTitle: "ERP DDT: collegamento tra gestionale e documenti di trasporto | Frasma"
-seoDescription: "ERP e DDT in entrata e in uscita: cosa registra il gestionale, cosa resta manuale in magazzino, dove si perde tempo e quando automatizzare con conferma umana."
+seoTitle: "ERP DDT: cosa fa il gestionale in entrata e uscita | Frasma"
+seoDescription: "Guida: cosa registra l'ERP sui DDT in entrata e in uscita, cosa resta al magazzino a mano e dove conviene automatizzare prima della conferma umana."
 excerpt: "Il gestionale non «fa» il DDT: collega movimenti, ordini e fatture. Qui la mappa di entrata e uscita, del lavoro manuale e del tempo che si può togliere senza scrivere al posto vostro."
 coverImage: /images/blog/cover-erp-ddt-cosa-fa-il-gestionale.png
 publishedAt: "2026-11-03"
