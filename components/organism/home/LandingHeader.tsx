@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useT, useLang } from "../../../lib/i18n/context";
+import type { WhatsappTopic } from "../../../lib/contact";
+import { WhatsappFilledLink } from "./LandingEntry";
 
 const NAV = [
   { href: "#moduli", label: "header.nav.modules" },
@@ -14,7 +16,7 @@ const NAV = [
 const linkClass =
   "hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent";
 
-export default function Header() {
+export default function Header({ whatsappTopic = "generic" }: { whatsappTopic?: WhatsappTopic }) {
   const t = useT();
   const { lang, setLang } = useLang();
   const companion = t("header.companion");
@@ -88,9 +90,7 @@ export default function Header() {
                 EN
               </button>
             </div>
-            <Link href="#contatti" className="btn-ink px-4">
-              {t("home.hero.cta")}
-            </Link>
+            <WhatsappFilledLink position="hero" className="btn-ink px-4" topic={whatsappTopic} />
           </div>
         </div>
       </nav>

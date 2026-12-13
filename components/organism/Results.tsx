@@ -27,7 +27,6 @@ type Case = {
   m2lKey: string;
   beforeKey: string;
   afterKey: string;
-  guides?: { href: string; key: string }[];
 };
 
 const CASES: Case[] = [
@@ -70,56 +69,6 @@ const CASES: Case[] = [
     m2lKey: "results.case2.m2l",
     beforeKey: "results.case2.before",
     afterKey: "results.case2.after",
-    guides: [
-      {
-        href: "/blog/software-manifattura",
-        key: "results.case2.guideManufacturingSoftware",
-      },
-      {
-        href: "/blog/programma-per-ddt-come-scegliere",
-        key: "results.case2.guideProgrammaDdt",
-      },
-      { href: "/blog/erp-ddt-cosa-fa-il-gestionale", key: "results.case2.guideErpDdt" },
-      { href: "/blog/registrazione-ddt-in-entrata", key: "results.case2.guideIncoming" },
-      { href: "/blog/lettura-automatica-ddt", key: "results.case2.guide" },
-      { href: "/blog/agenti-ai-per-aziende", key: "results.case2.guideAgents" },
-      {
-        href: "/blog/computer-per-intelligenza-artificiale-in-locale",
-        key: "results.case2.guideLocalHardware",
-      },
-      {
-        href: "/blog/software-calcolo-costi-produzione-officina",
-        key: "results.case2.guideCosting",
-      },
-      {
-        href: "/blog/costo-orario-macchina-officina",
-        key: "results.case2.guideMachineRate",
-      },
-      {
-        href: "/blog/software-produzione-officina",
-        key: "results.case2.guideProductionShopSoftware",
-      },
-      {
-        href: "/blog/software-gestione-produzione-meccanica",
-        key: "results.case2.guideProductionPlanning",
-      },
-      {
-        href: "/blog/ciclo-produttivo-officina-meccanica",
-        key: "results.case2.guideProductionCycle",
-      },
-      {
-        href: "/blog/costi-nascosti-commessa-officina-metalmeccanica",
-        key: "results.case2.guideHiddenCosts",
-      },
-      {
-        href: "/blog/software-preventivi-carpenteria-metallica",
-        key: "results.case2.guideSteelQuotes",
-      },
-      {
-        href: "/blog/odoo-produzione-distinta-base",
-        key: "results.case2.guideOdooBom",
-      },
-    ],
   },
   {
     idx: 2,
@@ -277,16 +226,6 @@ export default function Results() {
                     {t("results.caseCta")}
                   </Link>
                 </p>
-                {c.guides?.map((guide) => (
-                  <p key={guide.href} className="mt-2">
-                    <Link
-                      href={guide.href}
-                      className="text-[14px] text-ink-soft underline-offset-2 hover:underline"
-                    >
-                      {t(guide.key)}
-                    </Link>
-                  </p>
-                ))}
               </div>
             </motion.article>
           ))}
@@ -340,86 +279,6 @@ export default function Results() {
             </button>
           </div>
         </div>
-        <p className="mt-6 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/programma-per-ddt-come-scegliere"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideProgrammaDdt")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/erp-ddt-cosa-fa-il-gestionale"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuide")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/registrazione-ddt-in-entrata"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideIncoming")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/software-calcolo-costi-produzione-officina"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideCosting")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/costo-orario-macchina-officina"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideMachineRate")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/software-produzione-officina"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideProductionShopSoftware")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/software-gestione-produzione-meccanica"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideProductionPlanning")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/ciclo-produttivo-officina-meccanica"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideProductionCycle")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/costi-nascosti-commessa-officina-metalmeccanica"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideHiddenCosts")}
-          </Link>
-        </p>
-        <p className="mt-2 text-center text-[14px] text-ink-soft">
-          <Link
-            href="/blog/software-preventivi-carpenteria-metallica"
-            className="underline-offset-2 hover:text-accent hover:underline"
-          >
-            {t("results.featuredGuideSteelQuotes")}
-          </Link>
-        </p>
         <div className="mt-8 flex justify-center">
           <ProcessAssessment textButton={t("results.assessCta")} showArrow />
         </div>

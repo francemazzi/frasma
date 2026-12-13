@@ -2,8 +2,8 @@
 
 import { useT } from "../../../lib/i18n/context";
 import { Reveal } from "../../atoms/Reveal";
-import Link from "next/link";
 import { IntegrationLogoRail } from "../IntegrationLogos";
+import { EmailTextLink, WhatsappFilledLink } from "./LandingEntry";
 
 export default function HomeIntegrations() {
   const t = useT();
@@ -22,10 +22,9 @@ export default function HomeIntegrations() {
       </div>
 
       <div className="section-farm">
-        <div className="mt-8">
-          <Link href="#contatti" className="btn-ink">
-            {t("home.integrations.cta")}
-          </Link>
+        <div className="mt-8 flex flex-col items-start gap-3">
+          <WhatsappFilledLink position="cta" />
+          <EmailTextLink />
         </div>
       </div>
     </section>

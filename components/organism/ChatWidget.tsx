@@ -766,9 +766,11 @@ export default function ChatWidget() {
   return (
     <>
       {!isOpen && (
-        <button
-          type="button"
-          onClick={handleOpen}
+        <a
+          href={whatsappHref(lang)}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackWhatsappClick("chat")}
           className="fixed z-50 inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-[10px] rounded-full bg-ink px-3 py-3 font-sans text-sm font-medium text-paper transition-colors hover:bg-accent bottom-[max(1rem,env(safe-area-inset-bottom,0px))] right-[max(1rem,env(safe-area-inset-right,0px))] sm:bottom-6 sm:right-6 sm:min-w-0 sm:justify-start sm:px-[18px] sm:pl-[14px]"
           aria-label={t("chat.title")}
         >
@@ -780,7 +782,7 @@ export default function ChatWidget() {
             className="h-7 w-7 rounded-full object-cover"
           />
           <span className="hidden sm:inline">{t("chat.title")}</span>
-        </button>
+        </a>
       )}
 
       {isOpen && (

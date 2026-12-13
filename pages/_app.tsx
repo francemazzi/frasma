@@ -30,7 +30,7 @@ const ChatWidget = dynamic(
   { ssr: false, loading: () => null }
 );
 
-const HIDE_CHAT_PATHS = ["/manifattura", "/vibeup", "/lp/ordini-ddt"];
+const HIDE_CHAT_PATHS = ["/manifattura", "/vibeup", "/lp/ordini-ddt", "/lp/[slug]"];
 
 export default function App({ Component, pageProps }: AppProps) {
   const router = useRouter();

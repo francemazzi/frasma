@@ -60,6 +60,16 @@ export const en: Record<string, string> = {
     "Arca, Gesco, Zucchetti, Mago, TeamSystem, AutoCAD, Inventor, and the ERPs most used on the shop floor: we prepare the data for import, with validation before writing.",
   "integrations.railLabel":
     "Management systems and CAD we connect to",
+  "mcpBoard.eyebrow": "Same work",
+  "mcpBoard.title":
+    "The same Kanban inside Cursor, Claude, ChatGPT and Grok",
+  "mcpBoard.body":
+    "Clients follow the work from the tools they already use. There is no parallel board: they read and update the same project cards, with their own permissions.",
+  "mcpBoard.link": "How to connect",
+  "mcpBoard.cursor": "Plugin and Cloud Agents",
+  "mcpBoard.claude": "Connectors",
+  "mcpBoard.chatgpt": "Custom GPT",
+  "mcpBoard.grok": "Connectors",
   "hero.secondary": "See how it works",
   "hero.projects": "See real examples",
   "hero.card.title": "Studio — card",
@@ -622,6 +632,13 @@ export const en: Record<string, string> = {
   "assessment.back": "Back",
   "assessment.step": "Step {n} of {total}",
   "assessment.send": "Send the process",
+  "assessment.channel.title": "Send what you wrote",
+  "assessment.channel.body":
+    "The message is already filled with the process. Choose WhatsApp or email: you do not have to write it again.",
+  "assessment.channel.whatsapp": "Message me on WhatsApp",
+  "assessment.channel.email": "Send by email",
+  "assessment.channel.sent":
+    "The email is ready with the process details. If your mail app did not open, use WhatsApp: the text is the same.",
   "assessment.sending": "Sending...",
   "assessment.validation.name": "Enter your name.",
   "assessment.validation.email": "Enter a valid email.",

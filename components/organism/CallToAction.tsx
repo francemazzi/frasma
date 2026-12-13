@@ -1,10 +1,10 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 import { useT } from "../../lib/i18n/context";
 import { CONTACT, PHONE_HREF } from "../../lib/contact";
 import { Reveal } from "../atoms/Reveal";
-import WhatsappAltLink from "../molecols/WhatsappAltLink";
-import ProcessAssessment from "./ProcessAssessment";
 
 export default function CallToAction() {
   const t = useT();
@@ -18,8 +18,10 @@ export default function CallToAction() {
           {t("cta.title2")}
         </h2>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
-          <ProcessAssessment textButton={t("cta.button")} showArrow />
-          <WhatsappAltLink position="cta" />
+          <Link href="/raccontami" className="btn-ink">
+            <span>{t("cta.button")}</span>
+            <ArrowUpRight size={16} className="shrink-0" aria-hidden="true" />
+          </Link>
         </div>
         <p className="mt-4 text-[14px] text-ink-soft">
           {t("contact.callMe")}{" "}

@@ -61,6 +61,16 @@ export const it: Record<string, string> = {
     "Arca, Gesco, Zucchetti, Mago, TeamSystem, AutoCAD, Inventor e gli ERP più diffusi in officina: prepariamo i dati per l'import, con validazione prima della scrittura.",
   "integrations.railLabel":
     "Sistemi gestionali e CAD con cui ci colleghiamo",
+  "mcpBoard.eyebrow": "Stesso lavoro",
+  "mcpBoard.title":
+    "Lo stesso Kanban dentro Cursor, Claude, ChatGPT e Grok",
+  "mcpBoard.body":
+    "I clienti seguono gli sviluppi da dove lavorano già. Non c’è una board parallela: leggono e aggiornano le stesse card del progetto, con i permessi del proprio account.",
+  "mcpBoard.link": "Come si collega",
+  "mcpBoard.cursor": "Plugin e Cloud Agents",
+  "mcpBoard.claude": "Connectors",
+  "mcpBoard.chatgpt": "Custom GPT",
+  "mcpBoard.grok": "Connectors",
   "hero.secondary": "Guarda come funziona",
   "hero.projects": "Guarda esempi reali",
   "hero.card.title": "Studio — scheda",
@@ -624,6 +634,13 @@ export const it: Record<string, string> = {
   "assessment.back": "Indietro",
   "assessment.step": "Passo {n} di {total}",
   "assessment.send": "Invia il processo",
+  "assessment.channel.title": "Invia quello che hai scritto",
+  "assessment.channel.body":
+    "Il messaggio è già compilato con il processo. Scegli WhatsApp oppure l’email: non devi riscriverlo.",
+  "assessment.channel.whatsapp": "Scrivimi su WhatsApp",
+  "assessment.channel.email": "Invia per email",
+  "assessment.channel.sent":
+    "L’email è pronta con i dati del processo. Se il programma di posta non si è aperto, usa WhatsApp: il testo è lo stesso.",
   "assessment.sending": "Invio in corso...",
   "assessment.validation.name": "Inserisci il tuo nome.",
   "assessment.validation.email": "Inserisci un’email valida.",
