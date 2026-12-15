@@ -60,6 +60,16 @@ export const en: Record<string, string> = {
     "Arca, Gesco, Zucchetti, Mago, TeamSystem, AutoCAD, Inventor, and the ERPs most used on the shop floor: we prepare the data for import, with validation before writing.",
   "integrations.railLabel":
     "Management systems and CAD we connect to",
+  "mcpBoard.eyebrow": "Same work",
+  "mcpBoard.title":
+    "The same Kanban inside Cursor, Claude, ChatGPT and Grok",
+  "mcpBoard.body":
+    "Clients follow the work from the tools they already use. There is no parallel board: they read and update the same project cards, with their own permissions.",
+  "mcpBoard.link": "How to connect",
+  "mcpBoard.cursor": "Plugin and Cloud Agents",
+  "mcpBoard.claude": "Connectors",
+  "mcpBoard.chatgpt": "Custom GPT",
+  "mcpBoard.grok": "Connectors",
   "hero.secondary": "See how it works",
   "hero.projects": "See real examples",
   "hero.card.title": "Studio — card",
@@ -498,10 +508,6 @@ export const en: Record<string, string> = {
   "results.case2.guideAgents": "Guide: AI agents for companies",
   "results.case2.guideLocalHardware":
     "Guide: on-premise AI computer hardware",
-  "results.case2.guideOnPremEnterprise":
-    "Guide: on-premise enterprise AI — local vs cloud and data",
-  "results.case2.guideQuoteActualVariance":
-    "Guide: quote vs actual variance in the shop",
   "results.case2.guideIncoming": "Guide: registering incoming delivery notes",
   "results.case2.guideCosting":
     "Guide: how to calculate the real cost of a shop job",
@@ -515,10 +521,6 @@ export const en: Record<string, string> = {
     "Guide: mechanical shop production cycle",
   "results.case2.guideHiddenCosts":
     "Guide: hidden costs per job in a machining shop",
-  "results.case4.guideMaintenanceReports":
-    "Guide: maintenance intervention reports",
-  "results.case4.guidePredictiveMaintenance":
-    "Guide: predictive maintenance — data before the model",
   "results.case2.guideSteelQuotes":
     "Guide: steel fabrication quoting software",
   "results.case2.guideOdooBom":
@@ -539,12 +541,6 @@ export const en: Record<string, string> = {
     "Guide: machining production — jobs, machine load, and shop-floor progress",
   "results.featuredGuideProductionCycle":
     "Guide: shop production cycle — phases, work status, and machine load",
-  "results.featuredGuideQuoteActualVariance":
-    "Guide: machining time variance — quote vs actual",
-  "results.featuredGuideOnPremEnterprise":
-    "Guide: on-premise enterprise AI for manufacturing SMEs",
-  "results.featuredGuideMaintenanceReports":
-    "Guide: intervention reports and technician request handling",
   "results.featuredGuideHiddenCosts":
     "Guide: hidden costs per job — subcontractors, time, and margin",
   "results.featuredGuideSteelQuotes":
@@ -636,6 +632,13 @@ export const en: Record<string, string> = {
   "assessment.back": "Back",
   "assessment.step": "Step {n} of {total}",
   "assessment.send": "Send the process",
+  "assessment.channel.title": "Send what you wrote",
+  "assessment.channel.body":
+    "The message is already filled with the process. Choose WhatsApp or email: you do not have to write it again.",
+  "assessment.channel.whatsapp": "Message me on WhatsApp",
+  "assessment.channel.email": "Send by email",
+  "assessment.channel.sent":
+    "The email is ready with the process details. If your mail app did not open, use WhatsApp: the text is the same.",
   "assessment.sending": "Sending...",
   "assessment.validation.name": "Enter your name.",
   "assessment.validation.email": "Enter a valid email.",

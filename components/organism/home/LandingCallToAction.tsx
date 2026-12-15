@@ -3,7 +3,7 @@
 import { useT } from "../../../lib/i18n/context";
 import { CONTACT, EMAIL_HREF, PHONE_HREF } from "../../../lib/contact";
 import { Reveal } from "../../atoms/Reveal";
-import WhatsappIntentForm from "./WhatsappIntentForm";
+import { EmailTextLink, WhatsappFilledLink } from "./LandingEntry";
 
 export default function CallToAction() {
   const t = useT();
@@ -17,8 +17,9 @@ export default function CallToAction() {
         <p className="mt-6 max-w-[58ch] text-[17px] leading-[1.6] text-ink-soft">
           {t("home.contact.text")}
         </p>
-        <div className="mt-8">
-          <WhatsappIntentForm />
+        <div className="mt-8 flex flex-col items-start gap-3">
+          <WhatsappFilledLink position="cta" />
+          <EmailTextLink />
         </div>
         <p className="mt-5 text-[14px] text-ink-soft">
           <a href={PHONE_HREF} className="font-medium text-ink hover:text-accent">

@@ -1,8 +1,8 @@
 ---
 slug: automatizzare-ddt-email-intelligenza-artificiale
 title: "Come automatizzare l'inserimento dei DDT ricevuti via email con l'intelligenza artificiale"
-seoTitle: "Come automatizzare l'inserimento dei DDT ricevuti via email, poi import in Mago | Frasma"
-seoDescription: "Esempio pratico: DDT da email e PDF verso un registro Excel, poi importazione controllata in Mago, TeamSystem o un altro ERP."
+seoTitle: "Automatizzare DDT da email: PDF, Excel e import ERP | Frasma"
+seoDescription: "Tutorial operativo: DDT in allegato via email, estrazione dati dall'AI, controllo in Excel e import tracciato in Mago, TeamSystem o altro ERP."
 excerpt: "Esempio pratico: DDT da email e PDF verso un registro Excel, poi importazione controllata in Mago, TeamSystem o un altro ERP."
 publishedAt: "2026-07-12"
 updatedAt: "2026-07-12"

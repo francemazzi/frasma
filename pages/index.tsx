@@ -2,6 +2,7 @@ import Header from "../components/organism/Header";
 import Intro from "../components/organism/Intro";
 import Results from "../components/organism/Results";
 import Platform from "../components/organism/Platform";
+import SameBoard from "../components/organism/SameBoard";
 import StageProof from "../components/organism/StageProof";
 import WhyContactMe from "../components/organism/WhyContactMe";
 import Continuity from "../components/organism/Continuity";
@@ -55,6 +56,7 @@ export default function Home() {
         <Platform />
         <StageProof />
         <Results />
+        <SameBoard />
         <WhyContactMe />
         <Continuity />
         <FundingSupport />

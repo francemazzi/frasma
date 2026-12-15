@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import { useT } from "../../../lib/i18n/context";
 import { Reveal } from "../../atoms/Reveal";
+import { EmailTextLink, WhatsappFilledLink } from "./LandingEntry";
 import { BentoCard } from "../../atoms/Bento";
 import {
   AgentMock,
@@ -214,10 +214,9 @@ export default function HomeModules() {
           </button>
         </div>
 
-        <div className="mt-6">
-          <Link href="#contatti" className="btn-ink">
-            {t("home.hero.cta")}
-          </Link>
+        <div className="mt-6 flex flex-col items-start gap-3">
+          <WhatsappFilledLink position="cta" />
+          <EmailTextLink />
         </div>
       </div>
     </section>

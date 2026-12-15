@@ -1,9 +1,9 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 import { useT } from "../../lib/i18n/context";
 import { Reveal } from "../atoms/Reveal";
-import WhatsappAltLink from "../molecols/WhatsappAltLink";
-import ProcessAssessment from "./ProcessAssessment";
 import { AgentMock, MockStage } from "./productMocks";
 
 export default function Intro() {
@@ -34,8 +34,10 @@ export default function Intro() {
           delay={0.24}
           className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-3"
         >
-          <ProcessAssessment textButton={t("hero.cta")} showArrow />
-          <WhatsappAltLink position="hero" />
+          <Link href="/raccontami" className="btn-ink">
+            <span>{t("hero.cta")}</span>
+            <ArrowUpRight size={16} className="shrink-0" aria-hidden="true" />
+          </Link>
         </Reveal>
       </div>
 

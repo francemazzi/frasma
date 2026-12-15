@@ -26,6 +26,13 @@ export function whatsappHref(
   lang: "it" | "en" = "it",
   topic: WhatsappTopic = "generic",
 ): string {
-  const text = encodeURIComponent(WHATSAPP_PREFILL[topic][lang]);
-  return `https://wa.me/${CONTACT.whatsappNumber}?text=${text}`;
+  return whatsappHrefFromText(WHATSAPP_PREFILL[topic][lang]);
+}
+
+export function whatsappHrefFromText(text: string): string {
+  return `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(text)}`;
+}
+
+export function mailtoHref(subject: string, body: string): string {
+  return `${EMAIL_HREF}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }

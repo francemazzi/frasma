@@ -15,6 +15,8 @@ export const homeIt: Record<string, string> = {
   "home.lp.ogDescription":
     "Per l'ufficio tecnico, il magazzino e l'amministrazione. Il gestionale resta.",
   "home.hero.cta": "Richiedi la verifica",
+  "home.entry.whatsapp": "Scrivimi su WhatsApp",
+  "home.entry.email": "Scrivimi per email",
   "home.hero.secondary": "Scopri come si integra",
   "home.hero.micro": "Si parte dal documento che oggi ricopiate più spesso. Il gestionale resta.",
   "home.hero.strip1": "Ordini e DDT letti da email e PDF",
@@ -235,7 +237,7 @@ export const homeIt: Record<string, string> = {
 
   "home.contact.title": "Scrivici cosa volete portare nel gestionale",
   "home.contact.text":
-    "Nome, azienda, il documento e un'email. La richiesta arriva a Frasma e la risposta torna a quell'indirizzo.",
+    "WhatsApp è il modo più diretto. Se preferisci l'email, lascia nome, azienda e il documento.",
   "home.contact.cta": "Invia la richiesta",
   "home.contact.secondary": "Scrivici",
   "home.contact.micro":
@@ -282,6 +284,8 @@ export const homeEn: Record<string, string> = {
   "home.lp.ogDescription":
     "For the technical office, warehouse and admin. Your ERP stays.",
   "home.hero.cta": "Request a check",
+  "home.entry.whatsapp": "Message me on WhatsApp",
+  "home.entry.email": "Write to me by email",
   "home.hero.secondary": "How integration works",
   "home.hero.micro": "Start with the document you retype most often. Your ERP stays.",
   "home.hero.strip1": "Orders and delivery notes read from email and PDF",
@@ -499,7 +503,7 @@ export const homeEn: Record<string, string> = {
 
   "home.contact.title": "Tell us what you want in the ERP",
   "home.contact.text":
-    "Name, company, the document and an email. The request reaches Frasma and the answer comes back to that address.",
+    "WhatsApp is the direct way. If you prefer email, leave your name, company and the document.",
   "home.contact.cta": "Send the request",
   "home.contact.secondary": "Write to us",
   "home.contact.micro":

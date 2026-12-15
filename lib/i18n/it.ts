@@ -61,6 +61,16 @@ export const it: Record<string, string> = {
     "Arca, Gesco, Zucchetti, Mago, TeamSystem, AutoCAD, Inventor e gli ERP più diffusi in officina: prepariamo i dati per l'import, con validazione prima della scrittura.",
   "integrations.railLabel":
     "Sistemi gestionali e CAD con cui ci colleghiamo",
+  "mcpBoard.eyebrow": "Stesso lavoro",
+  "mcpBoard.title":
+    "Lo stesso Kanban dentro Cursor, Claude, ChatGPT e Grok",
+  "mcpBoard.body":
+    "I clienti seguono gli sviluppi da dove lavorano già. Non c’è una board parallela: leggono e aggiornano le stesse card del progetto, con i permessi del proprio account.",
+  "mcpBoard.link": "Come si collega",
+  "mcpBoard.cursor": "Plugin e Cloud Agents",
+  "mcpBoard.claude": "Connectors",
+  "mcpBoard.chatgpt": "Custom GPT",
+  "mcpBoard.grok": "Connectors",
   "hero.secondary": "Guarda come funziona",
   "hero.projects": "Guarda esempi reali",
   "hero.card.title": "Studio — scheda",
@@ -500,10 +510,6 @@ export const it: Record<string, string> = {
   "results.case2.guideAgents": "Guida: agenti AI per aziende",
   "results.case2.guideLocalHardware":
     "Guida: computer per intelligenza artificiale in locale",
-  "results.case2.guideOnPremEnterprise":
-    "Guida: AI on-premise in azienda — locale vs cloud e dati",
-  "results.case2.guideQuoteActualVariance":
-    "Guida: scostamento preventivo e consuntivo in officina",
   "results.case2.guideIncoming": "Guida: registrazione dei DDT in entrata",
   "results.case2.guideCosting":
     "Guida: come calcolare il costo reale di una commessa in officina",
@@ -517,10 +523,6 @@ export const it: Record<string, string> = {
     "Guida: ciclo produttivo officina meccanica",
   "results.case2.guideHiddenCosts":
     "Guida: costi nascosti per commessa in officina metalmeccanica",
-  "results.case4.guideMaintenanceReports":
-    "Guida: rapportini di intervento manutenzione",
-  "results.case4.guidePredictiveMaintenance":
-    "Guida: manutenzione predittiva — dati prima del modello",
   "results.case2.guideSteelQuotes":
     "Guida: software preventivi carpenteria metallica",
   "results.case2.guideOdooBom":
@@ -541,12 +543,6 @@ export const it: Record<string, string> = {
     "Guida: gestione produzione in officina meccanica — commesse, carico e avanzamento",
   "results.featuredGuideProductionCycle":
     "Guida: ciclo produttivo in officina — fasi, stato lavorazioni e carico macchine",
-  "results.featuredGuideQuoteActualVariance":
-    "Guida: scostamento tempi lavorazione — preventivo vs consuntivo",
-  "results.featuredGuideOnPremEnterprise":
-    "Guida: AI on-premise aziendale per PMI manifatturiere",
-  "results.featuredGuideMaintenanceReports":
-    "Guida: rapportini intervento e gestione richieste tecnici",
   "results.featuredGuideHiddenCosts":
     "Guida: costi nascosti per commessa — terzisti, tempi e margine",
   "results.featuredGuideSteelQuotes":
@@ -638,6 +634,13 @@ export const it: Record<string, string> = {
   "assessment.back": "Indietro",
   "assessment.step": "Passo {n} di {total}",
   "assessment.send": "Invia il processo",
+  "assessment.channel.title": "Invia quello che hai scritto",
+  "assessment.channel.body":
+    "Il messaggio è già compilato con il processo. Scegli WhatsApp oppure l’email: non devi riscriverlo.",
+  "assessment.channel.whatsapp": "Scrivimi su WhatsApp",
+  "assessment.channel.email": "Invia per email",
+  "assessment.channel.sent":
+    "L’email è pronta con i dati del processo. Se il programma di posta non si è aperto, usa WhatsApp: il testo è lo stesso.",
   "assessment.sending": "Invio in corso...",
   "assessment.validation.name": "Inserisci il tuo nome.",
   "assessment.validation.email": "Inserisci un’email valida.",
