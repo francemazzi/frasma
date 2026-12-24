@@ -29,7 +29,7 @@ La distinta su tabella supporta modelli, ancoraggi, quantità per configurazione
 
 Potete inserire una distinta su tabella **direttamente nell'assieme o nel particolare**, senza passare dal disegno. La procedura è **Inserisci > Tabelle > Distinta materiali**, PropertyManager, poi clic in area grafica per piazzare la tabella. La distinta compare nella cartella **Tabelle** dell'albero FeatureManager; dopo il salvataggio dell'assieme potete portarla nel disegno e, se serve, collegarla. Dettagli in [distinte negli assiemi](https://help.solidworks.com/2026/english/SolidWorks/Sldworks/c_Bills_of_Material_in_Assembly_DocumentsOH.htm) e in [inserimento in assieme o particolare](https://help.solidworks.com/2026/english/SolidWorks/Sldworks/t_inserting_bom_assembly_part.htm).
 
-Nel disegno la sequenza è: comando **Distinta materiali**, scelta della vista, proprietà nel PropertyManager, posizionamento del foglio se non usate l'ancora. Vedi [inserimento nel disegno](https://help.solidworks.com/2026/english/solidworks/sldworks/t_Inserting_a_Bill_of_Materials_into_a_Drawing.htm).
+Nel disegno la sequenza è: comando **Distinta materiali**, scelta della vista, proprietà nel PropertyManager, posizionamento della tabella sul foglio se non è agganciata al punto di ancoraggio. Vedi [inserimento nel disegno](https://help.solidworks.com/2026/english/solidworks/sldworks/t_Inserting_a_Bill_of_Materials_into_a_Drawing.htm).
 
 Tolleranze, indice di revisione e ciclo di lavorazione non escono da questa tabella da soli. Se la domanda è quella, il riferimento resta [ciclo e revisione non escono dallo STEP](/blog/ciclo-e-revisione-non-escono-dallo-step).
 
@@ -47,7 +47,7 @@ Nel **Bill of Materials PropertyManager** il campo **BOM Type** decide quali rig
 
 Per un **carico gestionale piatto** spesso serve **Parts only** o **Flattened**, a seconda di come strutturate gli articoli in anagrafica. Per verificare la struttura reale del montaggio, **Indented** è più leggibile. Se cambiate tipo su una distinta già inserita, il file può crescere e rallentare; l'help suggerisce di cancellare e reinserire la distinta con il tipo giusto.
 
-Sulla **distinta su tabella**, per unire righe uguali non contate solo sulla tabella così com'è: con tipo **Indented** potete usare **Combine Identical Components** dalla colonna struttura assieme ([Combinare voci uguali](https://help.solidworks.com/2026/english/SolidWorks/sldworks/t_combining_like_items_boms.htm)). Due istanze con proprietà personalizzate diverse restano righe separate finché non le trattate esplicitamente.
+Con la **distinta su tabella** di tipo **Indented** potete unire righe uguali con **Combine Identical Components** dalla colonna struttura assieme ([Combinare voci uguali](https://help.solidworks.com/2026/english/SolidWorks/sldworks/t_combining_like_items_boms.htm)). Il comando combina i componenti con lo stesso nome nella distinta e aggiorna la quantità.
 
 Sulla **distinta basata su Excel**, l'help nella sezione dedicata segnala che le righe si combinano quando tutti i campi coincidono, tranne il numero di posizione ([Bill of Materials - Overview](https://help.solidworks.com/2026/english/solidworks/sldworks/c_Bill_of_Materials_-_Overview2.htm)). Se vi aspettate una quantità e ne esce un'altra, controllate prima la fusione automatica sul foglio Excel.
 
@@ -126,7 +126,7 @@ Quando manca del tutto la struttura (solo PDF del complessivo, STEP senza distin
 
 ## Limiti da sapere prima di automatizzare
 
-**Fusione righe.** Su distinta su tabella e tipo Indented, l'unione passa da **Combine Identical Components** o da operazioni nella colonna struttura assieme ([Restructuring BOMs](https://help.solidworks.com/2026/english/solidworks/sldworks/c_restructuring_boms.htm)). Su **distinta basata su Excel**, l'help segnala la combinazione automatica quando tutti i campi coincidono tranne il numero di posizione ([Bill of Materials - Overview](https://help.solidworks.com/2026/english/solidworks/sldworks/c_Bill_of_Materials_-_Overview2.htm)). Il foglio va letto, non fidato al 100%.
+**Fusione righe.** Nella distinta su tabella di tipo Indented l'unione passa da **Combine Identical Components** o da operazioni nella colonna struttura assieme ([Restructuring BOMs](https://help.solidworks.com/2026/english/solidworks/sldworks/c_restructuring_boms.htm)). Su **distinta basata su Excel**, l'help segnala la combinazione automatica quando tutti i campi coincidono tranne il numero di posizione ([Bill of Materials - Overview](https://help.solidworks.com/2026/english/solidworks/sldworks/c_Bill_of_Materials_-_Overview2.htm)). Il foglio va riletto prima di usarlo.
 
 **Configurazioni multiple.** Una distinta può mostrare più configurazioni dell'assieme in colonne separate. L'import ERP di solito ne vuole una alla volta.
 
