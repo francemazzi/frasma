@@ -226,6 +226,16 @@ export default function Results() {
                     {t("results.caseCta")}
                   </Link>
                 </p>
+                {c.idx === 1 ? (
+                  <p className="mt-3">
+                    <Link
+                      href="/blog/distinta-base-solidworks"
+                      className="text-[13.5px] font-medium text-accent underline-offset-2 hover:underline"
+                    >
+                      {t("results.case2.guideSolidworksBom")}
+                    </Link>
+                  </p>
+                ) : null}
               </div>
             </motion.article>
           ))}

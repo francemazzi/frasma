@@ -251,6 +251,9 @@ describe("markdownForPath", () => {
     expect(sector).toContain(
       "https://www.frasma.org/blog/software-produzione-officina",
     );
+    expect(sector).toContain(
+      "https://www.frasma.org/blog/distinta-base-solidworks",
+    );
   });
 
   it("links the DDT reading guide from the manufacturing ERP case", () => {
@@ -267,6 +270,9 @@ describe("markdownForPath", () => {
     );
     expect(study).toContain(
       "https://www.frasma.org/blog/distinta-base-autocad",
+    );
+    expect(study).toContain(
+      "https://www.frasma.org/blog/distinta-base-solidworks",
     );
     expect(study).toContain(
       "https://www.frasma.org/blog/odoo-produzione-distinta-base",
@@ -325,6 +331,9 @@ describe("markdownForPath", () => {
     );
     expect(apps).toContain(
       "https://www.frasma.org/blog/odoo-produzione-distinta-base",
+    );
+    expect(apps).toContain(
+      "https://www.frasma.org/blog/distinta-base-solidworks",
     );
     expect(apps).toContain(
       "https://www.frasma.org/blog/costo-orario-macchina-officina",

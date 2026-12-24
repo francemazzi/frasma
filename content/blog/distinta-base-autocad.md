@@ -17,7 +17,7 @@ status: published
 
 In un ufficio tecnico di PMI il DWG è già sul tavolo. I particolari sono blocchi. Qualcuno ha compilato gli attributi: codice, descrizione, materiale. La domanda è concreta: **come si ottiene una distinta base da AutoCAD** senza ricopiare ogni riga a mano in Mago, TeamSystem o nell'altro gestionale già in uso?
 
-Non è la stessa domanda di quando il cliente manda solo il complessivo. Lì i particolari non esistono ancora: vanno scomposti, nominati, quotati. Quel collo di bottiglia sta in [la distinta da un disegno non è un carico](/blog/distinta-da-disegno-non-e-un-carico). Qui il disegno c'è, e dentro ci sono già i pezzi. Il lavoro è portarli fuori in una lista utilizzabile, controllarli, e solo dopo caricarli.
+Non è la stessa domanda di quando il cliente manda solo il complessivo. Lì i particolari non esistono ancora: vanno scomposti, nominati, quotati. Quel collo di bottiglia sta in [la distinta da un disegno non è un carico](/blog/distinta-da-disegno-non-e-un-carico). Qui il disegno c'è, e dentro ci sono già i pezzi. Il lavoro è portarli fuori in una lista utilizzabile, controllarli, e solo dopo caricarli. Per l'assieme 3D in SolidWorks, tabella distinta materiali ed export Excel, vedi [distinta base SolidWorks](/blog/distinta-base-solidworks).
 
 La tentazione è trattare l'export come un import. Si lancia DATAEXTRACTION, esce un Excel, qualcuno lo butta nel gestionale. L'Excel è un registro. Non è ancora la distinta in anagrafica.
 

@@ -527,6 +527,8 @@ export const it: Record<string, string> = {
     "Guida: software preventivi carpenteria metallica",
   "results.case2.guideOdooBom":
     "Guida: Odoo MRP e distinta base da CAD",
+  "results.case2.guideSolidworksBom":
+    "Guida: distinta base SolidWorks verso Excel e gestionale",
   "results.featuredGuideProgrammaDdt":
     "Guida: programma per DDT — come scegliere lo strumento giusto",
   "results.featuredGuide":

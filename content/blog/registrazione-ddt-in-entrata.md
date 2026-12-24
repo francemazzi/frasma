@@ -19,7 +19,7 @@ Chi cerca **registrazione DDT in entrata** di solito sta in uno di due posti. In
 
 Il gesto sembra lo stesso: prendere il Documento di Trasporto del fornitore e inserirlo nell'ERP. In realtà, in quel momento si decidono tre cose: **cosa è arrivato**, **a fronte di quale ordine**, **in che quantità e in che stato**. Se una delle tre è sbagliata, l'errore non resta sul foglio. Diventa giacenza, ordine aperto che non si chiude, fattura del fornitore che non torna.
 
-Questa guida è sul processo di registrazione: i controlli, l'abbinamento all'ordine, le differenze di quantità, gli errori più comuni e quando ha senso automatizzare. Non parla di come prendere i PDF dalla posta e leggerli: quello sta nel tutorial su [come automatizzare i DDT ricevuti via email](/blog/automatizzare-ddt-email-intelligenza-artificiale) e nella guida alla [lettura automatica dei DDT](/blog/lettura-automatica-ddt). Qui il documento è già sul tavolo. Il problema è registrarlo bene.
+Questa guida è sul processo di registrazione: i controlli, l'abbinamento all'ordine, le differenze di quantità, gli errori più comuni e quando ha senso automatizzare. Non parla di come prendere i PDF dalla posta e leggerli: quello sta nel tutorial su [come automatizzare i DDT ricevuti via email](/blog/automatizzare-ddt-email-intelligenza-artificiale) e nella guida alla [lettura automatica dei DDT](/blog/lettura-automatica-ddt). Qui il documento è già sul tavolo. Il problema è registrarlo bene. Per portare una **distinta da SolidWorks** al gestionale con lo stesso schema di controllo umano, vedi [distinta base SolidWorks](/blog/distinta-base-solidworks).
 
 ## Cosa vuol dire registrare un DDT in entrata
 

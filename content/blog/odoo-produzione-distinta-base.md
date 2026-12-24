@@ -39,7 +39,7 @@ Quello che Odoo **non** fa da solo è leggere il DWG, capire la revisione del ca
 
 Il disegno resta la fonte. Inventor e AutoCAD non si sostituiscono. Odoo non si sostituisce. L'export verso Odoo si definisce sul **tracciato reale** del cliente: quali colonne, quali codici prodotto, come mappare assiemi e componenti, se le operazioni si caricano insieme alla BoM o in un secondo momento.
 
-Il caso più stretto, DWG con blocchi e attributi, è quello di [distinta base da AutoCAD](/blog/distinta-base-autocad): DATAEXTRACTION verso XLSX o CSV, controllo in Excel, conferma umana. Da Inventor la lista può uscire da struttura del modello o da un foglio già esportato: la regola non cambia. Excel è il **registro di controllo**, non l'arrivo in Odoo.
+Il caso più stretto, DWG con blocchi e attributi, è quello di [distinta base da AutoCAD](/blog/distinta-base-autocad): DATAEXTRACTION verso XLSX o CSV, controllo in Excel, conferma umana. Da SolidWorks la lista esce dalla BOM verso Excel con la stessa regola di controllo, come in [distinta base SolidWorks](/blog/distinta-base-solidworks). Da Inventor la lista può uscire da struttura del modello o da un foglio già esportato: la regola non cambia. Excel è il **registro di controllo**, non l'arrivo in Odoo.
 
 Quando il cliente manda solo l'assieme e i particolari non ci sono ancora, il lavoro è un altro: [la distinta da un disegno non è un carico](/blog/distinta-da-disegno-non-e-un-carico). Quando mancano tolleranze, revisione e ciclo nel file 3D, il pezzo è [ciclo e revisione non escono dallo STEP](/blog/ciclo-e-revisione-non-escono-dallo-step). Prima di parlare di BoM in Odoo, quelle lacune vanno chiuse in ufficio tecnico, non al momento dell'import.
 
