@@ -242,6 +242,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         ),
       },
       {
+        path: "/blog/distinta-base-solidworks",
+        title: text(
+          "Distinta base da SolidWorks: tabella materiali, Excel e gestionale",
+          "Bill of materials from SolidWorks: BOM table, Excel, and ERP",
+        ),
+      },
+      {
         path: "/blog/costo-orario-macchina-officina",
         title: text(
           "Costo orario macchina officina: ammortamento, ore produttive e setup",
@@ -373,6 +380,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
   manufacturing: {
     articles: [
       {
+        path: "/blog/distinta-base-solidworks",
+        title: text(
+          "Distinta base da SolidWorks: tabella materiali, Excel e gestionale",
+          "Bill of materials from SolidWorks: BOM table, Excel, and ERP",
+        ),
+      },
+      {
         path: "/blog/software-manifattura",
         title: text(
           "Software manifattura: come scegliere gestionale, cosa resta fuori e quando non cambiare ERP",
@@ -437,6 +451,13 @@ export const PAGE_EXTRAS: Record<string, PageExtras> = {
         title: text(
           "Distinta base da AutoCAD: DATAEXTRACTION, Excel e gestionale",
           "Bill of materials from AutoCAD: DATAEXTRACTION, Excel, and ERP",
+        ),
+      },
+      {
+        path: "/blog/distinta-base-solidworks",
+        title: text(
+          "Distinta base da SolidWorks: tabella materiali, Excel e gestionale",
+          "Bill of materials from SolidWorks: BOM table, Excel, and ERP",
         ),
       },
       {

@@ -525,6 +525,8 @@ export const en: Record<string, string> = {
     "Guide: steel fabrication quoting software",
   "results.case2.guideOdooBom":
     "Guide: Odoo MRP and bill of materials from CAD",
+  "results.case2.guideSolidworksBom":
+    "Guide: SolidWorks bill of materials to Excel and ERP",
   "results.featuredGuideProgrammaDdt":
     "Guide: delivery-note software — how to choose the right tool",
   "results.featuredGuide":
