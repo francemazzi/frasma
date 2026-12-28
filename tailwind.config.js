@@ -17,6 +17,7 @@ module.exports = {
           DEFAULT: "#0A0A0A",
           2: "#3A3A3A",
           soft: "#7D8187",
+          muted: "#5F5B55",
           faint: "rgba(10,10,10,0.45)",
         },
         hairline: {
@@ -101,6 +102,7 @@ module.exports = {
         poppins: ["var(--font-satoshi)", "Arial", "Helvetica", "sans-serif"],
         serif: ["var(--font-satoshi)", "Arial", "Helvetica", "sans-serif"],
         mono: ["var(--font-geist-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
+        reading: ["var(--font-reading)", "Georgia", "serif"],
         script: ["var(--font-satoshi)", "Arial", "Helvetica", "sans-serif"],
       },
       borderRadius: {
