@@ -20,12 +20,10 @@ export const en: Record<string, string> = {
 
   // Header
   "header.book": "Book",
-  "header.schedule": "Assess a process",
   "header.companion": "",
   "header.menu": "Menu",
   "header.menuClose": "Close",
   "header.nav.cases": "Case studies",
-  "header.nav.platform": "How it works",
   "header.nav.modules": "Modules",
   "header.nav.start": "How to start",
   "header.nav.integrations": "Integrations",

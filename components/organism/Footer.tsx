@@ -1,112 +1,78 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { useT } from "../../lib/i18n/context";
+import { useLang, useT } from "../../lib/i18n/context";
 import ContactLinks from "../molecols/ContactLinks";
 
-export default function Footer() {
+type Props = {
+  /** Homepage: lines up with its wider column. */
+  home?: boolean;
+};
+
+/** Site footer. The warm band separates it from the white inner pages. */
+export default function Footer({ home = false }: Props) {
   const t = useT();
+  const { lang } = useLang();
+  const groups = [
+    {
+      title: lang === "it" ? "Sito" : "Site",
+      links: [
+        ["/servizi", t("footer.services")],
+        ["/casi", t("footer.cases")],
+        ["/manifattura", t("footer.manufacturing")],
+        ["/blog", "Blog"],
+      ],
+    },
+    {
+      title: lang === "it" ? "Per chi sviluppa" : "For developers",
+      links: [
+        ["/for-agents", t("footer.forAgents")],
+        ["https://app.frasma.org/mcp", lang === "it" ? "Kanban in Claude e ChatGPT" : "Kanban in Claude and ChatGPT"],
+        ["https://github.com/francemazzi", "GitHub"],
+        ["https://smithery.ai/servers/francemazzi/frasma", "Smithery"],
+      ],
+    },
+    {
+      title: lang === "it" ? "Altrove" : "Elsewhere",
+      links: [
+        ["https://www.linkedin.com/in/francesco-saverio-mazzi-1a76b4159/", "LinkedIn"],
+        ["https://www.youtube.com/@frasmatech", "YouTube"],
+        ["/privacy", t("footer.privacy")],
+        ["/cookie-policy", t("footer.cookies")],
+      ],
+    },
+  ];
 
   return (
-    <footer className="border-t border-hairline py-10 pb-20 text-[12px] font-medium text-ink-soft">
-      <div className="section-farm">
-        <div className="flex flex-col sm:flex-row justify-between items-start gap-6">
-          <div className="flex flex-col gap-4">
-            <div className="flex items-center gap-3">
-              <Image
-                src="/logo-frasma.png"
-                alt="Frasma"
-                width={36}
-                height={36}
-                className="h-8 w-8 rounded-full object-cover"
-              />
-              <p>{t("footer.info")}</p>
-            </div>
-            <ContactLinks />
-          </div>
-          <div className="flex gap-5 flex-wrap items-center">
-            <Link
-              href="/servizi"
-              className="hover:text-accent transition-colors"
-            >
-              {t("footer.services")}
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link href="/casi" className="hover:text-accent transition-colors">
-              {t("footer.cases")}
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="/manifattura"
-              className="hover:text-accent transition-colors"
-            >
-              {t("footer.manufacturing")}
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="/for-agents"
-              className="hover:text-accent transition-colors"
-            >
-              {t("footer.forAgents")}
-            </Link>
-            {/* <span className="text-ink-faint">·</span>
-            <Link href="/studio" className="hover:text-accent transition-colors">
-              {t("footer.startupStudio")}
-            </Link> */}
-            <span className="text-ink-faint">·</span>
-            <Link href="/blog" className="hover:text-accent transition-colors">
-              Blog
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="https://github.com/francemazzi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              GitHub
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="https://smithery.ai/servers/francemazzi/frasma"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              Smithery
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="https://www.linkedin.com/in/francesco-saverio-mazzi-1a76b4159/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              LinkedIn
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="https://www.youtube.com/@frasmatech"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              YouTube
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link href="/privacy" className="hover:text-accent transition-colors">
-              {t("footer.privacy")}
-            </Link>
-            <span className="text-ink-faint">·</span>
-            <Link
-              href="/cookie-policy"
-              className="hover:text-accent transition-colors"
-            >
-              {t("footer.cookies")}
-            </Link>
+    <footer className="he bg-paper-2 text-ink">
+      <div className={`${home ? "he-wrap" : "section-farm"} py-14 sm:py-20`}>
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+          <ContactLinks className="!flex-col !items-start !gap-3 !text-[16px] [&>span]:!text-ink-muted" />
+          <div className="grid grid-cols-2 gap-10 sm:grid-cols-3">
+            {groups.map((group) => (
+              <div key={group.title}>
+                <h2 className="mb-2 text-[15px] font-normal text-ink-muted">{group.title}</h2>
+                <ul className="list-none text-[16px] text-ink">
+                  {group.links.map(([href, label]) => {
+                    const external = href.startsWith("http");
+                    return (
+                      <li key={href}>
+                        <Link
+                          href={href}
+                          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                          className="inline-block py-1.5 transition-colors duration-150 hover:text-accent"
+                        >
+                          {label}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
+        <p className="mt-14 text-[14px] text-ink-muted">{t("footer.info")}</p>
       </div>
     </footer>
   );
