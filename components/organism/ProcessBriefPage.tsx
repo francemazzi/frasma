@@ -1,11 +1,12 @@
 "use client";
 
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { useRouter } from "next/router";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import DictationButton from "../atoms/DictationButton";
 import { INPUT_CLASS, TEXTAREA_CLASS } from "../atoms/formClasses";
 import { readAttribution } from "../../lib/attribution";
-import { mailtoHref, whatsappHrefFromText } from "../../lib/contact";
+import { whatsappHrefFromText } from "../../lib/contact";
 import { useLang, useT } from "../../lib/i18n/context";
 import { trackWhatsappClick } from "../../lib/analytics/events";
 import { buildProcessContactMessage } from "../../lib/processContact";
@@ -26,6 +27,8 @@ type Step = 1 | 2 | 3 | 4;
 type SubmitStatus = "idle" | "submitting" | "success" | "error";
 
 const TOTAL_STEPS = 4;
+/** The thank-you page fires the conversion signals, as for the "Valuta un processo" form. */
+const DISCOUNT_PATH = "/discount?conv=contact";
 const FINAL_SUBMIT_GUARD_MS = 400;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -49,6 +52,7 @@ const FIELD_MAX: Record<DictatableField, number> = {
 export default function ProcessBriefPage() {
   const t = useT();
   const { lang } = useLang();
+  const router = useRouter();
   const [step, setStep] = useState<Step>(1);
   const [choosing, setChoosing] = useState(false);
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
@@ -155,8 +159,8 @@ export default function ProcessBriefPage() {
         );
         return;
       }
-      window.location.href = mailtoHref(message.subject, message.text);
       setStatus("success");
+      void router.push(DISCOUNT_PATH);
     } catch {
       setStatus("error");
       setErrorMessage(t("assessment.error.network"));
@@ -232,7 +236,7 @@ export default function ProcessBriefPage() {
           <div className="p-6 sm:p-8">
             <CheckCircle2 size={38} className="mb-5 text-accent" aria-hidden="true" />
             <p className="max-w-[54ch] text-[15px] leading-[1.65] text-ink-2">
-              {t("assessment.channel.sent")}
+              {t("assessment.success.description")}
             </p>
           </div>
         ) : (

@@ -32,7 +32,3 @@ export function whatsappHref(
 export function whatsappHrefFromText(text: string): string {
   return `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }
-
-export function mailtoHref(subject: string, body: string): string {
-  return `${EMAIL_HREF}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}

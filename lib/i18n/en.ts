@@ -639,8 +639,6 @@ export const en: Record<string, string> = {
     "The message is already filled with the process. Choose WhatsApp or email: you do not have to write it again.",
   "assessment.channel.whatsapp": "Message me on WhatsApp",
   "assessment.channel.email": "Send by email",
-  "assessment.channel.sent":
-    "The email is ready with the process details. If your mail app did not open, use WhatsApp: the text is the same.",
   "assessment.sending": "Sending...",
   "assessment.validation.name": "Enter your name.",
   "assessment.validation.email": "Enter a valid email.",

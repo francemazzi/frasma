@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mailtoHref, whatsappHrefFromText } from "./contact";
+import { whatsappHrefFromText } from "./contact";
 import { buildProcessContactMessage } from "./processContact";
 
 const draft = {
@@ -25,16 +25,13 @@ describe("buildProcessContactMessage", () => {
     expect(message.text).toContain("40 ordini a settimana");
   });
 
-  it("prepares the same facts for WhatsApp and email", () => {
+  it("prepares the same facts for WhatsApp", () => {
     const message = buildProcessContactMessage(draft, "it");
     const whatsapp = whatsappHrefFromText(message.text);
-    const email = mailtoHref(message.subject, message.text);
 
     expect(whatsapp).toContain("https://wa.me/393793671312?text=");
     expect(decodeURIComponent(whatsapp.split("text=")[1] ?? "")).toContain(
       "Copiamo le righe degli ordini PDF nel gestionale.",
     );
-    expect(email.startsWith("mailto:frasma@frasma.org?")).toBe(true);
-    expect(decodeURIComponent(email)).toContain("giulia@officina.it");
   });
 });
