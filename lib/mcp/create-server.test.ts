@@ -2,7 +2,8 @@ import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
 import { describe, expect, it } from "vitest";
 
-import { createFrasmaMcpServer } from "./create-server";
+import { NeedCategorySchema } from "../chat/diagnostic";
+import { createFrasmaMcpServer, MAX_TOOL_INPUT_ELEMENTS } from "./create-server";
 
 const TOOL_NAMES = [
   "get_frasma_profile",
@@ -72,6 +73,66 @@ describe("Frasma MCP server handshake", () => {
         name: "Frasma",
         discovery: { mcp: expect.stringContaining("/api/mcp") },
       });
+    } finally {
+      await client.close();
+      await mcpServer.close();
+    }
+  });
+
+  it("accepts the largest valid summary and rejects calls over the element cap", async () => {
+    const mcpServer = createFrasmaMcpServer();
+    const client = new Client({ name: "frasma-test", version: "0.0.1" });
+    const [clientTransport, serverTransport] =
+      InMemoryTransport.createLinkedPair();
+    await Promise.all([
+      mcpServer.connect(serverTransport),
+      client.connect(clientTransport),
+    ]);
+
+    const list = Array.from({ length: 20 }, (_, i) => `Voce di prova ${i}`);
+    const summary = {
+      clientName: "Prova Test",
+      clientEmail: "prova@example.com",
+      clientCompany: "Prova Srl",
+      sector: "manifattura",
+      process: "DDT in entrata",
+      currentWorkflow: "Inserimento manuale dei DDT nel gestionale.",
+      bottlenecks: list,
+      currentSystems: list,
+      volumesAndFrequency: "40 DDT al giorno",
+      baselineMetrics: list,
+      dataAvailable: list,
+      constraints: list,
+      desiredOutcomes: list,
+      needCategories: NeedCategorySchema.options,
+      opportunities: list,
+      recommendations: list,
+      openQuestions: list,
+      nextSteps: list,
+      language: "it",
+    };
+
+    try {
+      const accepted = await client.callTool({
+        name: "prepare_diagnostic_summary",
+        arguments: summary,
+      });
+      expect(accepted.isError).not.toBe(true);
+
+      const rejected = await client.callTool({
+        name: "prepare_diagnostic_summary",
+        arguments: {
+          ...summary,
+          bottlenecks: Array.from(
+            { length: MAX_TOOL_INPUT_ELEMENTS + 1 },
+            () => "x",
+          ),
+        },
+      });
+      expect(rejected.isError).toBe(true);
+      expect(JSON.stringify(rejected.content)).toContain(
+        `more than the maximum of ${MAX_TOOL_INPUT_ELEMENTS} elements`,
+      );
     } finally {
       await client.close();
       await mcpServer.close();

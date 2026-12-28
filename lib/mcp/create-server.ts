@@ -25,11 +25,21 @@ const readOnlyAnnotations = {
   openWorldHint: false,
 } as const;
 
+/**
+ * Caps the array elements plus object keys of one tool call before validation.
+ * The SDK leaves it off by default. The largest valid input, a full diagnostic
+ * summary, stays under 250.
+ */
+export const MAX_TOOL_INPUT_ELEMENTS = 500;
+
 export function createFrasmaMcpServer(): McpServer {
-  const server = new McpServer({
-    name: "frasma",
-    version: "1.0.0",
-  });
+  const server = new McpServer(
+    {
+      name: "frasma",
+      version: "1.0.0",
+    },
+    { maxToolInputElements: MAX_TOOL_INPUT_ELEMENTS },
+  );
 
   server.registerTool(
     "get_frasma_profile",
