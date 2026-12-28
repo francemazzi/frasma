@@ -21,6 +21,12 @@ const nextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        // Address of the homepage proposal before it became the homepage.
+        source: "/anteprima",
+        destination: "/",
+        permanent: false,
+      },
     ];
   },
   async headers() {

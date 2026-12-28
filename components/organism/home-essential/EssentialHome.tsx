@@ -7,7 +7,14 @@ import { CONTACT, PHONE_HREF } from "../../../lib/contact";
 import ProcessAssessment from "../ProcessAssessment";
 import CaseList from "./CaseList";
 import ProductPrototype from "./ProductPrototype";
-import { HOME_MORE_SERVICES, HOME_PROBLEMS, TICKETING_HREF, WIKI_HREF } from "./homeServices";
+import {
+  FUNDING_GUIDE_HREFS,
+  HOME_FUNDING,
+  HOME_MORE_SERVICES,
+  HOME_PROBLEMS,
+  TICKETING_HREF,
+  WIKI_HREF,
+} from "./homeServices";
 import SiteFooter from "./SiteFooter";
 import SiteHeader from "./SiteHeader";
 
@@ -23,6 +30,7 @@ export default function EssentialHome() {
   const t = useT();
   const { lang } = useLang();
   const more = HOME_MORE_SERVICES[lang];
+  const funding = HOME_FUNDING[lang];
 
   return (
     <div className="he bg-paper-2 font-sans text-ink">
@@ -45,7 +53,7 @@ export default function EssentialHome() {
               {t("hero.cta")}
             </Link>
           </div>
-          <div className="mt-12 sm:mt-14">
+          <div id="come-funziona" className="mt-12 scroll-mt-24 sm:mt-14">
             <ProductPrototype />
           </div>
         </section>
@@ -120,6 +128,10 @@ export default function EssentialHome() {
               </li>
             ))}
           </ol>
+          <p className="he-lead mt-12">
+            <strong className="font-sans font-medium text-ink">{t("continuity.item3.title")}.</strong>{" "}
+            {t("continuity.item3.desc")}
+          </p>
         </section>
 
         <section id="chi" className="he-wrap grid items-center gap-10 py-20 sm:py-28 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
@@ -145,6 +157,12 @@ export default function EssentialHome() {
               <p className="mt-2 max-w-[62ch] font-reading text-[17px] leading-[1.6] text-ink-muted">
                 {t("funding.desc")}
               </p>
+              <p className="mt-3 max-w-[62ch] font-reading text-[17px] leading-[1.6] text-ink-muted">
+                {funding.before}
+                <Link href={FUNDING_GUIDE_HREFS[0]} className={INLINE_LINK}>{funding.guides[0]}</Link>
+                {funding.between}
+                <Link href={FUNDING_GUIDE_HREFS[1]} className={INLINE_LINK}>{funding.guides[1]}</Link>.
+              </p>
             </div>
             <div className="he-assess shrink-0">
               <ProcessAssessment textButton={t("funding.cta")} />
@@ -153,7 +171,7 @@ export default function EssentialHome() {
         </section>
 
         <section id="contact" className="bg-accent-2 py-24 text-paper sm:py-36">
-          <div className="he-wrap">
+          <div id="contatti" className="he-wrap scroll-mt-32">
             <h2 className="max-w-[20ch] text-[clamp(36px,5.4vw,70px)] font-medium leading-[1.04] tracking-[-0.04em] [text-wrap:balance]">
               {t("cta.title1")} {t("cta.titleEm")}
               {t("cta.title2")}
