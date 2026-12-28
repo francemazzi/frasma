@@ -35,6 +35,17 @@ describe("parseLandingLead", () => {
       }),
     ).toBeUndefined();
   });
+
+  it("rejects an email that would send the reply to another address", () => {
+    expect(
+      parseLandingLead({
+        name: "Anna",
+        company: "Officina Bianchi",
+        intent: "ddt",
+        email: "anna,altro@bianchi.it",
+      }),
+    ).toBeUndefined();
+  });
 });
 
 describe("landingLeadMessage", () => {

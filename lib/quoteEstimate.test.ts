@@ -162,6 +162,10 @@ describe("parseQuoteLead", () => {
     expect(lead?.result).toMatchObject({ fit: "below" });
   });
 
+  it("rejects an email that would send the reply to another address", () => {
+    expect(parseQuoteLead({ ...priced, email: "anna,altro@bianchi.it" })).toBeUndefined();
+  });
+
   it("rejects a below-budget lead with neither phone nor email", () => {
     expect(parseQuoteLead({ ...priced, phone: "", email: "", budget: "under3" })).toBeUndefined();
   });
