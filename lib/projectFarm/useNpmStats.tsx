@@ -35,6 +35,7 @@ export function NpmStatsProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (packageNames.length === 0) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- nothing to fetch: settle the initial loading state
       setLoading(false);
       setStats({});
       return;

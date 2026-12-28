@@ -36,6 +36,7 @@ const NavBar = () => {
     >
       <div className=" py-4 px-4 flex flex-row justify-between items-center drop-shadow-lg ">
         <div>
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a
             className={`px-5 py-2 text-[28px] ${
               currentRoute === "/" && "text-[red]"

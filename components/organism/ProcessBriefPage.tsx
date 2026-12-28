@@ -58,6 +58,7 @@ export default function ProcessBriefPage() {
 
   useEffect(() => {
     if (!choosing) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- re-arms the double-submit guard when the step closes
       setSubmitReady(false);
       return;
     }

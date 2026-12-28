@@ -638,6 +638,7 @@ export default function ChatWidget() {
       router.pathname === "/404" || router.query.chat === "open";
 
     if (shouldAutoOpen) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- opens once from the URL, which is only known on the client
       handleOpen();
     }
   }, [router.pathname, router.query.chat, handleOpen]);

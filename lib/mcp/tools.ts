@@ -36,9 +36,11 @@ export const searchFrasmaKnowledgeInputShape = {
       "Search query for verified Frasma knowledge, e.g. DDT ERP or HACCP procedures.",
     ),
   locale: localeToolField,
+  // Not startsWith(): zod >= 4.6 would add the non-standard
+  // "format": "starts_with" to the published JSON Schema.
   pagePath: z
     .string()
-    .startsWith("/")
+    .regex(/^\/.*/)
     .optional()
     .describe("Optional canonical site path to scope results, e.g. /servizi/ddt-erp."),
 };
