@@ -11,9 +11,8 @@ function SiteMap() {
 }
 
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
-  const { getAllPostSummaries, getAllTags } = await import("../lib/blog/posts");
+  const { getAllPostSummaries } = await import("../lib/blog/posts");
   const posts = getAllPostSummaries();
-  const tags = getAllTags();
   const today = new Date().toISOString().slice(0, 10);
   const latestPostDate =
     posts[0]?.updatedAt ?? posts[0]?.publishedAt ?? today;
@@ -31,16 +30,8 @@ export const getServerSideProps: GetServerSideProps = async ({ res }) => {
     priority: "0.6",
   }));
 
-  const tagEntries: SitemapEntry[] = tags.map((tag) => ({
-    loc: absoluteUrl(`/blog/tag/${tag}`),
-    lastmod: latestPostDate,
-    changefreq: "weekly",
-    priority: "0.5",
-  }));
-
-  const sitemap = buildSitemapXml(
-    catalogEntries.concat(blogEntries, tagEntries),
-  );
+  // Tag pages stay out: they are noindex and only repeat the article list.
+  const sitemap = buildSitemapXml(catalogEntries.concat(blogEntries));
 
   res.setHeader("Content-Type", "text/xml");
   res.write(sitemap);
