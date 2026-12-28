@@ -427,7 +427,7 @@
     @apply bg-paper-2;
   }
 
-  /* Homepage (components/organism/home-essential) */
+  /* Homepage (components/organism/home-essential), site header and footer */
   .he-wrap {
     @apply mx-auto w-full max-w-[1200px] px-5 sm:px-10;
   }

@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLang, useT } from "../../../lib/i18n/context";
 import { CONTACT, PHONE_HREF } from "../../../lib/contact";
+import Footer from "../Footer";
+import Header from "../Header";
 import ProcessAssessment from "../ProcessAssessment";
 import CaseList from "./CaseList";
 import ProductPrototype from "./ProductPrototype";
@@ -15,8 +17,6 @@ import {
   TICKETING_HREF,
   WIKI_HREF,
 } from "./homeServices";
-import SiteFooter from "./SiteFooter";
-import SiteHeader from "./SiteHeader";
 
 const SYSTEMS = [
   "Zucchetti", "TeamSystem", "Mago", "Arca", "eSolver", "Gesco", "Mexal",
@@ -34,7 +34,7 @@ export default function EssentialHome() {
 
   return (
     <div className="he bg-paper-2 font-sans text-ink">
-      <SiteHeader />
+      <Header home />
       <main>
         <section className="he-wrap pb-20 pt-12 sm:pb-28 sm:pt-20">
           <h1 className="text-[clamp(42px,6.2vw,80px)] font-medium leading-[1.02] tracking-[-0.04em]">
@@ -193,7 +193,7 @@ export default function EssentialHome() {
           </div>
         </section>
       </main>
-      <SiteFooter />
+      <Footer home />
     </div>
   );
 }

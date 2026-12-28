@@ -23,7 +23,7 @@ export default function RaccontamiPage() {
         ]}
       />
       <main className="min-h-screen bg-paper font-sans">
-        <Header />
+        <Header cta={false} />
         <ProcessBriefPage />
         <Footer />
       </main>
