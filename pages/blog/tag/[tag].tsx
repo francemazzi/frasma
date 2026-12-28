@@ -26,6 +26,8 @@ export default function BlogTagPage({ tag, posts }: TagPageProps) {
         title={title}
         description={description}
         path={path}
+        noindex
+        follow
         feedUrl={FEED_URL}
         jsonLd={[
           breadcrumbJsonLd([

@@ -16,6 +16,8 @@ type SeoProps = {
   image?: string;
   type?: "website" | "article";
   noindex?: boolean;
+  /** With `noindex`: crawlers may still follow the links on the page. */
+  follow?: boolean;
   publishedTime?: string;
   modifiedTime?: string;
   tags?: string[];
@@ -50,6 +52,7 @@ export default function Seo({
   image = SHARE_IMAGE,
   type = "website",
   noindex = false,
+  follow = false,
   publishedTime,
   modifiedTime,
   tags,
@@ -62,7 +65,7 @@ export default function Seo({
   const imageUrl = absoluteUrl(image);
   const isCompactShareImage = imageUrl === SHARE_IMAGE;
   const robots = noindex
-    ? "noindex,nofollow"
+    ? `noindex,${follow ? "follow" : "nofollow"}`
     : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
   const structuredData = buildJsonLd(jsonLd);
 
