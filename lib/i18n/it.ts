@@ -374,7 +374,7 @@ export const it: Record<string, string> = {
   "funding.desc":
     "Analizziamo gratuitamente se il tuo progetto AI può essere finanziato tramite i bandi attivi, prima ancora di preparare il preventivo.",
   "funding.body":
-    "Sono un fornitore iscritto all'Elenco Fornitori 4.0. Posso occuparmi della parte tecnica, del preventivo e della scheda progetto per clienti interessati a software e AI. Il Voucher Doppia Transizione Lombardia 2026 è chiuso: oggi valutiamo SI4.0, iperammortamento e, da novembre, il Voucher Cloud e Cybersecurity.",
+    "Sono un fornitore iscritto all'Elenco Fornitori 4.0. Posso occuparmi della parte tecnica, del preventivo e della scheda progetto per clienti interessati a software e AI. Il Voucher Doppia Transizione Lombardia e il bando SI4.0 del 2026 sono chiusi: oggi valutiamo l'iperammortamento e, fino al 20 gennaio 2027, il Voucher Cloud e Cybersecurity.",
   "funding.cta": "Prenota una verifica gratuita",
 
   // CTA (editorial)
