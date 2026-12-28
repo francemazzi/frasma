@@ -6,12 +6,24 @@ import Link from "next/link";
 import { Minus, Plus } from "lucide-react";
 import { useT } from "../../../lib/i18n/context";
 
-const CASES = [
-  { key: "case2", img: "/image/use_case/caso-02-lamiera.jpg", href: "/casi/documenti-erp-manifattura" },
+type HomeCase = {
+  key: string;
+  img: string;
+  href: string;
+  guide?: { href: string; key: string };
+};
+
+const CASES: readonly HomeCase[] = [
+  {
+    key: "case2",
+    img: "/image/use_case/caso-02-lamiera.jpg",
+    href: "/casi/documenti-erp-manifattura",
+    guide: { href: "/blog/distinta-base-solidworks", key: "results.case2.guideSolidworksBom" },
+  },
   { key: "case1", img: "/image/use_case/caso-01-alimentare.jpg", href: "/casi/procedure-alimentari" },
   { key: "case4", img: "/image/use_case/caso-03-cella-frigo.jpg", href: "/casi/manutenzione-impianti" },
   { key: "case3", img: "/image/use_case/caso-04-agricoltura.jpg", href: "/casi/operazioni-agri-food" },
-] as const;
+];
 
 export default function CaseList() {
   const t = useT();
@@ -91,9 +103,16 @@ export default function CaseList() {
                       </span>
                       <span className="max-w-[44ch] text-[16px] leading-[1.45] text-ink-muted">{t(`${k}.m1l`)}</span>
                     </p>
-                    <Link href={item.href} className="he-link mt-6">
-                      {t("results.caseCta")}
-                    </Link>
+                    <div className="mt-6 flex flex-col items-start gap-1">
+                      <Link href={item.href} className="he-link">
+                        {t("results.caseCta")}
+                      </Link>
+                      {item.guide ? (
+                        <Link href={item.guide.href} className="he-link">
+                          {t(item.guide.key)}
+                        </Link>
+                      ) : null}
+                    </div>
                   </div>
                 </div>
               </div>

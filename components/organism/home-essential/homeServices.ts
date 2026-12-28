@@ -48,5 +48,27 @@ export const HOME_MORE_SERVICES = {
   },
 } as const;
 
+/**
+ * Grant windows open and close: name only the register and the guides here, and keep
+ * dates and eligibility in the articles.
+ */
+export const HOME_FUNDING = {
+  it: {
+    before: "Sono un fornitore iscritto all'Elenco Fornitori 4.0. Per orientarti ci sono le guide su ",
+    between: " e ",
+    guides: ["iperammortamento 2026–2028", "Voucher Cloud e Cybersecurity"],
+  },
+  en: {
+    before: "I am listed in the Industry 4.0 Suppliers Register. To get your bearings, read the guides (in Italian) on ",
+    between: " and the ",
+    guides: ["hyper-depreciation 2026–2028", "Cloud and Cybersecurity Voucher"],
+  },
+} as const;
+
+export const FUNDING_GUIDE_HREFS = [
+  "/blog/iperammortamento-2026",
+  "/blog/voucher-cloud-cybersecurity-2026",
+] as const;
+
 export const TICKETING_HREF = "/servizi/ticketing-manutenzione";
 export const WIKI_HREF = "/servizi/wiki-aziendale-ai";

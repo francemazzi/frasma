@@ -641,8 +641,6 @@ export const it: Record<string, string> = {
     "Il messaggio è già compilato con il processo. Scegli WhatsApp oppure l’email: non devi riscriverlo.",
   "assessment.channel.whatsapp": "Scrivimi su WhatsApp",
   "assessment.channel.email": "Invia per email",
-  "assessment.channel.sent":
-    "L’email è pronta con i dati del processo. Se il programma di posta non si è aperto, usa WhatsApp: il testo è lo stesso.",
   "assessment.sending": "Invio in corso...",
   "assessment.validation.name": "Inserisci il tuo nome.",
   "assessment.validation.email": "Inserisci un’email valida.",

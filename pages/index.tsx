@@ -1,17 +1,7 @@
-import Header from "../components/organism/Header";
-import Intro from "../components/organism/Intro";
-import Results from "../components/organism/Results";
-import Platform from "../components/organism/Platform";
-import SameBoard from "../components/organism/SameBoard";
-import StageProof from "../components/organism/StageProof";
-import WhyContactMe from "../components/organism/WhyContactMe";
-import Continuity from "../components/organism/Continuity";
-import QualifyLead from "../components/organism/QualifyLead";
-import FundingSupport from "../components/organism/FundingSupport";
-import Founder from "../components/organism/Founder";
-import CallToAction from "../components/organism/CallToAction";
-import Footer from "../components/organism/Footer";
+import { Source_Serif_4 } from "next/font/google";
 import Seo from "../components/Seo";
+import EssentialHome from "../components/organism/home-essential/EssentialHome";
+import { HOME_SERVICE_IDS } from "../components/organism/home-essential/homeServices";
 import { useLang, useT } from "../lib/i18n/context";
 import {
   breadcrumbJsonLd,
@@ -21,49 +11,31 @@ import {
   websiteJsonLd,
 } from "../lib/seo";
 
-const HOMEPAGE_SERVICE_IDS = [
-  "delivery-notes-to-erp",
-  "workflow-procedures",
-  "custom-management-software",
-  "company-wiki-brain",
-] as const;
+const reading = Source_Serif_4({
+  subsets: ["latin"],
+  variable: "--font-reading",
+  display: "swap",
+});
 
 export default function Home() {
   const t = useT();
   const { lang } = useLang();
-  const title = t("meta.title");
-  const description = t("meta.description");
 
   return (
-    <>
+    <div className={reading.variable}>
       <Seo
-        title={title}
-        description={description}
+        title={t("meta.title")}
+        description={t("meta.description")}
         path="/"
         jsonLd={[
           websiteJsonLd,
           professionalServiceJsonLd,
           personJsonLd,
-          serviceOfferCatalogJsonLd(lang, HOMEPAGE_SERVICE_IDS),
+          serviceOfferCatalogJsonLd(lang, HOME_SERVICE_IDS),
           breadcrumbJsonLd([{ name: "Home", path: "/" }]),
         ]}
       />
-
-      <main className="min-h-screen bg-paper font-sans">
-        <Header />
-        <Intro />
-        <QualifyLead />
-        <Platform />
-        <StageProof />
-        <Results />
-        <SameBoard />
-        <WhyContactMe />
-        <Continuity />
-        <FundingSupport />
-        <Founder />
-        <CallToAction />
-        <Footer />
-      </main>
-    </>
+      <EssentialHome />
+    </div>
   );
 }
