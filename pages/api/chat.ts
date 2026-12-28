@@ -87,7 +87,9 @@ const searchKnowledgeTool = tool(
     schema: z.object({
       query: z.string().min(1).max(500),
       locale: z.enum(["it", "en"]),
-      pagePath: z.string().startsWith("/").optional(),
+      // Not startsWith(): zod >= 4.6 would add the non-standard
+      // "format": "starts_with" to the tool schema sent to the model.
+      pagePath: z.string().regex(/^\/.*/).optional(),
     }),
   },
 );

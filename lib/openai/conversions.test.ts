@@ -96,7 +96,10 @@ describe("sendLeadCreatedEvent", () => {
     const fetchImpl = vi.fn(async () => new Response("{}", { status: 200 }));
     const ok = await sendLeadCreatedEvent(event, "test-key", fetchImpl);
     expect(ok).toBe(true);
-    const [url, init] = fetchImpl.mock.calls[0] as [string, RequestInit];
+    const [url, init] = fetchImpl.mock.calls[0] as unknown as [
+      string,
+      RequestInit,
+    ];
     expect(url).toBe(
       "https://bzr.openai.com/v1/events?pid=486zF127dHBQWpfKXd4umE",
     );

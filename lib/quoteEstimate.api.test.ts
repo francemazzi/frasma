@@ -35,7 +35,7 @@ function createRequest(body: unknown): NextApiRequest {
     body,
     headers: { "x-forwarded-for": "203.0.113.10" },
     socket: {},
-  } as NextApiRequest;
+  } as unknown as NextApiRequest;
 }
 
 const lead = {
@@ -63,7 +63,9 @@ describe("quote estimate API", () => {
     expect(state.status).toBe(200);
     expect(state.body).toEqual({ ok: true, delivered: true });
     expect(deliverNotificationEmail).toHaveBeenCalledOnce();
-    const message = deliverNotificationEmail.mock.calls[0]?.[0] as { text: string };
+    const [message] = deliverNotificationEmail.mock.calls[0] as unknown as [
+      { text: string },
+    ];
     expect(message.text).toContain("3.000–7.000 €");
   });
 
