@@ -1,3 +1,5 @@
+import { isPlainMailbox } from "./email/address";
+
 export const LANDING_INTENTS = ["ddt", "quotes", "bom", "sheets", "other"] as const;
 export type LandingIntent = (typeof LANDING_INTENTS)[number];
 
@@ -17,8 +19,6 @@ export type LandingLead = {
   email: string;
 };
 
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
 function cleanLine(value: unknown, max: number): string {
   if (typeof value !== "string") return "";
   return value.replace(/[\u0000-\u001F\u007F]+/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
@@ -30,7 +30,7 @@ function isIntent(value: string): value is LandingIntent {
 
 export function normalizeWorkEmail(value: unknown): string | undefined {
   const email = cleanLine(value, 120).toLowerCase();
-  if (!email || !EMAIL_PATTERN.test(email)) return undefined;
+  if (!email || !isPlainMailbox(email)) return undefined;
   return email;
 }
 

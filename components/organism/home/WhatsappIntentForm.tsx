@@ -2,12 +2,13 @@
 
 import { useId, useState, type FormEvent } from "react";
 import { FIELD_LABEL_CLASS, INPUT_CLASS } from "../../atoms/formClasses";
+import { isPlainMailbox } from "../../../lib/email/address";
 import { useLang, useT } from "../../../lib/i18n/context";
 import { buildWhatsappIntentHref } from "../../../lib/whatsappIntent";
 
 function emailLooksValid(value: string): boolean {
-  const email = value.trim().toLowerCase();
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 120;
+  const email = value.trim();
+  return email.length <= 120 && isPlainMailbox(email);
 }
 
 function readCookie(name: string): string {

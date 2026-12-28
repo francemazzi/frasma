@@ -4,6 +4,7 @@
  */
 
 import { CONTACT } from "./contact";
+import { isPlainMailbox } from "./email/address";
 
 export const PROBLEMS = ["ddt", "quotes", "job", "quality", "other"] as const;
 export type Problem = (typeof PROBLEMS)[number];
@@ -110,8 +111,6 @@ export const GUIDE: Record<Exclude<Problem, "other">, string> = {
   job: "/blog/software-calcolo-costi-produzione-officina",
   quality: "/blog/lotti-haccp-tracciabilita-alimentare",
 };
-
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function assertNever(value: never): never {
   throw new Error(`Unexpected quote value: ${String(value)}`);
@@ -244,7 +243,7 @@ export function normalizePhone(value: unknown): string | undefined {
 export function normalizeOptionalEmail(value: unknown): string | undefined {
   const email = cleanLine(value, 120).toLowerCase();
   if (!email) return undefined;
-  if (!EMAIL_PATTERN.test(email)) return undefined;
+  if (!isPlainMailbox(email)) return undefined;
   return email;
 }
 
