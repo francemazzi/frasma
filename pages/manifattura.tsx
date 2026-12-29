@@ -19,6 +19,8 @@ import ProblemCard from "../components/organism/ProblemCard";
 import AreaCard from "../components/organism/AreaCard";
 import CaseCard from "../components/organism/CaseCard";
 import DashboardMockup from "../components/organism/DashboardMockup";
+import Footer from "../components/organism/Footer";
+import Header from "../components/organism/Header";
 import Seo from "../components/Seo";
 import { breadcrumbJsonLd, SITE_URL } from "../lib/seo";
 
@@ -59,7 +61,7 @@ const problemi = [
     node: (
       <>
         RFQ e richieste fornitori gestite via <strong>mail</strong>, senza
-        tracciabilita.
+        tracciabilità.
       </>
     ),
   },
@@ -108,7 +110,7 @@ const benefici: { key: string; node: React.ReactNode }[] = [
     node: (
       <>
         Riduzione dei tempi operativi: <strong>preventivi da giorni a minuti</strong>{" "}
-        e meno attivita ripetitive.
+        e meno attività ripetitive.
       </>
     ),
   },
@@ -134,7 +136,7 @@ const benefici: { key: string; node: React.ReactNode }[] = [
     key: "tracciabilita",
     node: (
       <>
-        <strong>Tracciabilita reale</strong> tra ufficio tecnico, acquisti e
+        <strong>Tracciabilità reale</strong> tra ufficio tecnico, acquisti e
         produzione: chi ha fatto cosa, quando e su quale commessa.
       </>
     ),
@@ -148,7 +150,7 @@ const casiTipici = [
     testo: (
       <>
         Ogni offerta richiede <strong>copia-incolla</strong>, verifiche su fonti
-        diverse e passaggi tra piu persone.
+        diverse e passaggi tra più persone.
       </>
     ),
   },
@@ -157,7 +159,7 @@ const casiTipici = [
     titolo: "ERP presente, ma processo reale ancora su Excel e mail",
     testo: (
       <>
-        Il gestionale c&apos;e, ma la parte operativa si regge su{" "}
+        Il gestionale c&apos;è, ma la parte operativa si regge su{" "}
         <strong>file locali, messaggi e passaggi manuali</strong>. Quando il
         foglio è il magazzino, la guida è{" "}
         <Link
@@ -177,7 +179,7 @@ const casiTipici = [
     testo: (
       <>
         Nessuna dashboard, nessuna fonte unica. I colli di bottiglia emergono{" "}
-        <strong>quando e gia tardi</strong>.
+        <strong>quando è già tardi</strong>.
       </>
     ),
   },
@@ -198,8 +200,8 @@ const proof: { key: string; node: React.ReactNode }[] = [
     key: "rfq",
     node: (
       <>
-        Workflow RFQ e richieste fornitori con <strong>priorita visibili</strong>{" "}
-        e storico decisioni: niente piu mail perse.
+        Workflow RFQ e richieste fornitori con <strong>priorità visibili</strong>{" "}
+        e storico decisioni: niente più mail perse.
       </>
     ),
   },
@@ -207,7 +209,7 @@ const proof: { key: string; node: React.ReactNode }[] = [
     key: "qualita",
     node: (
       <>
-        Registrazione non conformita e documenti qualita: da moduli cartacei a
+        Registrazione non conformità e documenti qualità: da moduli cartacei a{" "}
         <strong>flusso digitale tracciato</strong>.
       </>
     ),
@@ -240,8 +242,8 @@ const progetti = [
     ),
     risultato: (
       <>
-        <strong>Vista unica</strong> sullo stato commessa, priorita chiare e
-        passaggi tra reparti piu fluidi. Circa{" "}
+        <strong>Vista unica</strong> sullo stato commessa, priorità chiare e
+        passaggi tra reparti più fluidi. Circa{" "}
         <strong>8 ore risparmiate a settimana</strong> in allineamenti manuali.
       </>
     ),
@@ -251,7 +253,7 @@ const progetti = [
     problema: (
       <>
         Richieste materiali <strong>disperse tra mail e chat</strong>, con poca
-        tracciabilita delle approvazioni.
+        tracciabilità delle approvazioni.
       </>
     ),
     risultato: (
@@ -275,7 +277,7 @@ const ctaVariants: Record<CtaVariantKey, CtaVariant> = {
   a: {
     finalPrimary: "Richiedi la verifica di fattibilità",
     finalMicrocopy:
-      "Porta un processo reale: in 30 minuti identifichiamo colli di bottiglia, priorita e prossimo passo operativo.",
+      "Porta un processo reale: in 30 minuti identifichiamo colli di bottiglia, priorità e prossimo passo operativo.",
   },
   b: {
     finalPrimary: "Richiedi la verifica di fattibilità",
@@ -329,14 +331,16 @@ export default function ManifatturaPage() {
       />
 
       <main className="min-h-screen bg-farm-bg text-farm-text">
+        <Header />
+
         {/* ── Hero ── */}
         <section className="section-farm pt-16 pb-20 sm:pt-24 sm:pb-28 relative overflow-hidden">
           <div className="relative lg:pr-[420px]">
             <p className="mb-5 inline-flex rounded-full border border-farm-border bg-farm-surface px-4 py-2 text-sm font-medium text-farm-secondary">
-              Il gestionale c&apos;e. Il processo no.
+              Il gestionale c&apos;è. Il processo no.
             </p>
             <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">
-              Il gestionale c&apos;e. Ma il lavoro gira ancora su{" "}
+              Il gestionale c&apos;è. Ma il lavoro gira ancora su{" "}
               <span className="text-sage">Excel, mail e PDF</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-farm-secondary sm:text-lg">
@@ -450,7 +454,7 @@ export default function ManifatturaPage() {
         </section>
 
         {/* ── Casi d'uso ── */}
-        <section id="casi-uso" className="section-farm py-16 sm:py-20">
+        <section id="casi-uso" className="section-farm scroll-mt-16 py-16 sm:py-20">
           <h2 className="text-2xl font-semibold sm:text-3xl">
             Casi d&apos;uso frequenti
           </h2>
@@ -517,7 +521,7 @@ export default function ManifatturaPage() {
               </p>
               <p className="mt-2 text-sm text-farm-secondary leading-relaxed">
                 Mappo il <strong>flusso attuale</strong>, i punti di attrito e
-                le attivita che oggi fanno perdere piu tempo.
+                le attività che oggi fanno perdere più tempo.
               </p>
             </article>
             <article className="rounded-xl border border-farm-border bg-farm-surface p-5">
@@ -526,7 +530,7 @@ export default function ManifatturaPage() {
               </p>
               <p className="mt-2 text-sm text-farm-secondary leading-relaxed">
                 Sviluppo una <strong>prima versione testabile</strong> per
-                validare subito utilita e adozione.
+                validare subito utilità e adozione.
               </p>
             </article>
             <article className="rounded-xl border border-farm-border bg-farm-surface p-5">
@@ -544,7 +548,7 @@ export default function ManifatturaPage() {
         {/* ── Proof ── */}
         <section className="section-farm py-16 sm:py-20">
           <h2 className="text-2xl font-semibold sm:text-3xl">
-            Problemi gia affrontati
+            Problemi già affrontati
           </h2>
           <ul className="mt-6 grid gap-3">
             {proof.map((item) => (
@@ -585,7 +589,7 @@ export default function ManifatturaPage() {
         </section>
 
         {/* ── Progetti ── */}
-        <section id="progetti" className="section-farm py-16 sm:py-20">
+        <section id="progetti" className="section-farm scroll-mt-16 py-16 sm:py-20">
           <h2 className="text-2xl font-semibold sm:text-3xl">Progetti</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {progetti.map((progetto) => (
@@ -635,11 +639,13 @@ export default function ManifatturaPage() {
                 Nessuna offerta commerciale durante la call
               </span>
               <span className="rounded-full border border-farm-border bg-farm-surface px-3 py-1">
-                Disponibilita mensile limitata
+                Disponibilità mensile limitata
               </span>
             </div>
           </div>
         </section>
+
+        <Footer />
       </main>
     </>
   );
