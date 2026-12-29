@@ -3,6 +3,7 @@ slug: gestione-carico-macchine-excel
 title: "Gestione carico macchine: calcolo delle ore e foglio Excel"
 seoDescription: "Come calcolare il carico macchine in officina: ore disponibili, ore impegnate, attrezzaggi e residuo. Con un foglio Excel di partenza e un esempio."
 excerpt: "Come calcolare il carico macchine in officina: ore disponibili, ore impegnate, attrezzaggi e residuo. Con un foglio Excel di partenza e un esempio."
+coverImage: /images/blog/cover-gestione-carico-macchine-excel.png
 publishedAt: "2026-12-29"
 updatedAt: "2026-12-29"
 tags:
