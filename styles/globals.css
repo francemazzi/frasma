@@ -383,6 +383,10 @@
     @apply w-full rounded-3xl border border-farm-border my-8;
   }
 
+  .blog-content pre {
+    overflow-x: auto;
+  }
+
   /* Keep page margins intact: only the table wrapper scrolls horizontally. */
   .blog-content .blog-table-scroll {
     display: block;
