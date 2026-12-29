@@ -72,6 +72,8 @@ Il **carico** risponde a domande semplici: quante ore o quanti lotti sono già i
 
 Non serve prevedere il futuro con precisione assoluta. Serve **vedere il sovraccarico** prima che diventi ritardo.
 
+Se per ora il carico lo tenete su un foglio, qui trovate [come calcolare ore disponibili e ore impegnate](/blog/gestione-carico-macchine-excel).
+
 ### Avanzamento in reparto
 
 L'**avanzamento** è dove la maggior parte dei progetti fallisce. Non basta «ordine aperto / chiuso» nel gestionale.

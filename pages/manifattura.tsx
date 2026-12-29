@@ -179,7 +179,15 @@ const casiTipici = [
     testo: (
       <>
         Nessuna dashboard, nessuna fonte unica. I colli di bottiglia emergono{" "}
-        <strong>quando è già tardi</strong>.
+        <strong>quando è già tardi</strong>. Per vedere prima se una macchina è
+        già piena, c&apos;è la guida alla{" "}
+        <Link
+          href="/blog/gestione-carico-macchine-excel"
+          className="text-sage-700 underline-offset-2 hover:underline"
+        >
+          gestione del carico macchine
+        </Link>
+        .
       </>
     ),
   },
