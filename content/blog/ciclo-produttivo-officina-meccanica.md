@@ -87,6 +87,8 @@ Per ogni centro utile (non tutte le postazioni, solo quelle che fanno collo di b
 
 La **sequenza** è l'ordine in cui attraversate le fasi per *questa* commessa. Il **carico** è come quelle sequenze si impilano nel tempo sulle macchine. Excel può fare una tabella; non aggiorna lo **stato lavorazioni** quando l'operatore chiude la tornitura e il pezzo va in cassa senza etichetta aggiornata.
 
+Per fare il conto passo per passo, con un esempio e un foglio di partenza, c'è la guida alla [gestione del carico macchine in Excel](/blog/gestione-carico-macchine-excel).
+
 Un segnale che il ciclo non è governato: alla domanda «a che punto è la commessa?» la risposta richiede tre telefonate. Un secondo segnale: il terzista risulta «in corso» in testa al capo officina e «non ancora spedito» in ufficio acquisti.
 
 [Valuta come collegare ciclo, stato e reparto in manifattura](/manifattura)
